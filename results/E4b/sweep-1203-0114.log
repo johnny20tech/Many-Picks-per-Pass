@@ -1,0 +1,43 @@
+== 01:14:08 fashion-mnist-784-euclidean M=4096: waiting for the lock
+fashion-mnist-784-euclidean N=60000 D=784 M=4096 threads=8 (loaded in 0.0s)
+  base           15.5726s   1.00x  IDENTICAL
+  prune           9.3448s   1.67x  evals 53.2%  IDENTICAL
+  pool K=64       0.8815s  17.67x  rounds 77  IDENTICAL
+  pool K=256      0.7904s  19.70x  rounds 27  IDENTICAL
+  pool K=1024     0.8372s  18.60x  rounds 14  IDENTICAL
+== 01:16:00 nytimes-256-angular M=4096: waiting for the lock
+nytimes-256-angular N=290000 D=256 M=4096 threads=8 (loaded in 0.1s)
+  base           27.0783s   1.00x  IDENTICAL
+  prune          26.9221s   1.01x  evals 98.7%  IDENTICAL
+  pool K=64       1.4829s  18.26x  rounds 96  IDENTICAL
+  pool K=256      1.2862s  21.05x  rounds 37  IDENTICAL
+  pool K=1024     1.1852s  22.85x  rounds 19  IDENTICAL
+== 01:20:21 glove-100-angular M=4096: waiting for the lock
+glove-100-angular N=1183514 D=100 M=4096 threads=8 (loaded in 0.2s)
+  base           44.8972s   1.00x  IDENTICAL
+  prune          44.9145s   1.00x  evals 99.7%  IDENTICAL
+  pool K=64       2.1358s  21.02x  rounds 87  IDENTICAL
+  pool K=256      1.8958s  23.68x  rounds 34  IDENTICAL
+  pool K=1024     1.6139s  27.82x  rounds 18  IDENTICAL
+== 01:26:50 sift-128-euclidean M=4096: waiting for the lock
+sift-128-euclidean N=1000000 D=128 M=4096 threads=8 (loaded in 0.1s)
+  base           48.0799s   1.00x  IDENTICAL
+  prune          44.5447s   1.08x  evals 85.9%  IDENTICAL
+  pool K=64       2.3576s  20.39x  rounds 83  IDENTICAL
+  pool K=256      2.0115s  23.90x  rounds 32  IDENTICAL
+  pool K=1024     1.8155s  26.48x  rounds 17  IDENTICAL
+== 01:33:15 fashion-mnist-784-euclidean M=16384: waiting for the lock
+fashion-mnist-784-euclidean N=60000 D=784 M=16384 threads=8 (loaded in 0.0s)
+  base           61.9979s   1.00x  IDENTICAL
+  prune          26.4398s   2.34x  evals 28.1%  IDENTICAL
+  pool K=64       3.4506s  17.97x  rounds 273  IDENTICAL
+  pool K=256      3.2063s  19.34x  rounds 79  IDENTICAL
+  pool K=1024     3.3503s  18.51x  rounds 29  IDENTICAL
+== 01:39:42 gist-960-euclidean M=4096: waiting for the lock
+gist-960-euclidean N=1000000 D=960 M=4096 threads=8 (loaded in 1.1s)
+  base          367.2804s   1.00x  IDENTICAL
+  prune         296.1206s   1.24x  evals 77.6%  IDENTICAL
+  pool K=64      17.1377s  21.43x  rounds 77  IDENTICAL
+  pool K=256     15.0473s  24.41x  rounds 25  IDENTICAL
+  pool K=1024    13.9075s  26.41x  rounds 10  IDENTICAL
+== 02:15:58 done: /home/user/NTU-PP-MiniConf/results/E4b/*-1203-0114.csv, 0 failures

@@ -1,0 +1,151 @@
+fashion-mnist-784-euclidean N=60000 D=784 M=1024 prune: median 0.2810s over 5 reps, rounds 1023, identical=1, evals_frac=0.743095
+fashion-mnist-784-euclidean N=60000 D=784 M=1024 pool+prune K=64 BT=16: median 0.0230s over 5 reps, rounds 26, identical=1, evals_frac=0.969000
+fashion-mnist-784-euclidean N=60000 D=784 M=1024 pool+prune K=64 BT=32: median 0.0216s over 5 reps, rounds 26, identical=1, evals_frac=0.973311
+fashion-mnist-784-euclidean N=60000 D=784 M=1024 pool+prune K=64 BT=64: median 0.0270s over 5 reps, rounds 26, identical=1, evals_frac=0.982158
+fashion-mnist-784-euclidean N=60000 D=784 M=1024 pool+prune K=256 BT=16: median 0.0197s over 5 reps, rounds 13, identical=1, evals_frac=0.975253
+fashion-mnist-784-euclidean N=60000 D=784 M=1024 pool+prune K=256 BT=32: median 0.0176s over 5 reps, rounds 13, identical=1, evals_frac=0.978436
+fashion-mnist-784-euclidean N=60000 D=784 M=1024 pool+prune K=256 BT=64: median 0.0225s over 5 reps, rounds 13, identical=1, evals_frac=0.982160
+fashion-mnist-784-euclidean N=60000 D=784 M=1024 pool+prune K=1024 BT=16: median 0.0274s over 5 reps, rounds 8, identical=1, evals_frac=0.983058
+fashion-mnist-784-euclidean N=60000 D=784 M=1024 pool+prune K=1024 BT=32: median 0.0257s over 5 reps, rounds 8, identical=1, evals_frac=0.986301
+fashion-mnist-784-euclidean N=60000 D=784 M=1024 pool+prune K=1024 BT=64: median 0.0294s over 5 reps, rounds 8, identical=1, evals_frac=0.987021
+gist-960-euclidean N=1000000 D=960 M=1024 prune: median 4.0506s over 5 reps, rounds 1023, identical=1, evals_frac=0.634054
+gist-960-euclidean N=1000000 D=960 M=1024 pool+prune K=64 BT=16: median 0.3300s over 5 reps, rounds 24, identical=1, evals_frac=0.855359
+gist-960-euclidean N=1000000 D=960 M=1024 pool+prune K=64 BT=32: median 0.2922s over 5 reps, rounds 24, identical=1, evals_frac=0.888165
+gist-960-euclidean N=1000000 D=960 M=1024 pool+prune K=64 BT=64: median 0.3075s over 5 reps, rounds 24, identical=1, evals_frac=0.840458
+gist-960-euclidean N=1000000 D=960 M=1024 pool+prune K=256 BT=16: median 0.2947s over 5 reps, rounds 10, identical=1, evals_frac=0.884256
+gist-960-euclidean N=1000000 D=960 M=1024 pool+prune K=256 BT=32: median 0.2487s over 5 reps, rounds 10, identical=1, evals_frac=0.885529
+gist-960-euclidean N=1000000 D=960 M=1024 pool+prune K=256 BT=64: median 0.2675s over 5 reps, rounds 10, identical=1, evals_frac=0.903981
+gist-960-euclidean N=1000000 D=960 M=1024 pool+prune K=1024 BT=16: median 0.2869s over 5 reps, rounds 5, identical=1, evals_frac=0.888027
+gist-960-euclidean N=1000000 D=960 M=1024 pool+prune K=1024 BT=32: median 0.2376s over 5 reps, rounds 5, identical=1, evals_frac=0.895242
+gist-960-euclidean N=1000000 D=960 M=1024 pool+prune K=1024 BT=64: median 0.2376s over 5 reps, rounds 5, identical=1, evals_frac=0.914218
+glove-100-angular N=1183514 D=100 M=1024 prune: median 0.5851s over 5 reps, rounds 1023, identical=1, evals_frac=0.998969
+glove-100-angular N=1183514 D=100 M=1024 pool+prune K=64 BT=16: median 0.0383s over 5 reps, rounds 34, identical=1, evals_frac=0.999353
+glove-100-angular N=1183514 D=100 M=1024 pool+prune K=64 BT=32: median 0.0482s over 5 reps, rounds 34, identical=1, evals_frac=0.999413
+glove-100-angular N=1183514 D=100 M=1024 pool+prune K=64 BT=64: median 0.0607s over 5 reps, rounds 34, identical=1, evals_frac=0.999487
+glove-100-angular N=1183514 D=100 M=1024 pool+prune K=256 BT=16: median 0.0284s over 5 reps, rounds 18, identical=1, evals_frac=0.999424
+glove-100-angular N=1183514 D=100 M=1024 pool+prune K=256 BT=32: median 0.0337s over 5 reps, rounds 18, identical=1, evals_frac=0.999453
+glove-100-angular N=1183514 D=100 M=1024 pool+prune K=256 BT=64: median 0.0423s over 5 reps, rounds 18, identical=1, evals_frac=0.999477
+glove-100-angular N=1183514 D=100 M=1024 pool+prune K=1024 BT=16: median 0.0329s over 5 reps, rounds 12, identical=1, evals_frac=0.999523
+glove-100-angular N=1183514 D=100 M=1024 pool+prune K=1024 BT=32: median 0.0358s over 5 reps, rounds 12, identical=1, evals_frac=0.999533
+glove-100-angular N=1183514 D=100 M=1024 pool+prune K=1024 BT=64: median 0.0409s over 5 reps, rounds 12, identical=1, evals_frac=0.999532
+nytimes-256-angular N=290000 D=256 M=1024 prune: median 0.3816s over 5 reps, rounds 1023, identical=1, evals_frac=0.996484
+nytimes-256-angular N=290000 D=256 M=1024 pool+prune K=64 BT=16: median 0.0343s over 5 reps, rounds 36, identical=1, evals_frac=0.997412
+nytimes-256-angular N=290000 D=256 M=1024 pool+prune K=64 BT=32: median 0.0350s over 5 reps, rounds 36, identical=1, evals_frac=0.997565
+nytimes-256-angular N=290000 D=256 M=1024 pool+prune K=64 BT=64: median 0.0410s over 5 reps, rounds 36, identical=1, evals_frac=0.998134
+nytimes-256-angular N=290000 D=256 M=1024 pool+prune K=256 BT=16: median 0.0284s over 5 reps, rounds 19, identical=1, evals_frac=0.997659
+nytimes-256-angular N=290000 D=256 M=1024 pool+prune K=256 BT=32: median 0.0254s over 5 reps, rounds 19, identical=1, evals_frac=0.997867
+nytimes-256-angular N=290000 D=256 M=1024 pool+prune K=256 BT=64: median 0.0290s over 5 reps, rounds 19, identical=1, evals_frac=0.998142
+nytimes-256-angular N=290000 D=256 M=1024 pool+prune K=1024 BT=16: median 0.0343s over 5 reps, rounds 12, identical=1, evals_frac=0.998220
+nytimes-256-angular N=290000 D=256 M=1024 pool+prune K=1024 BT=32: median 0.0313s over 5 reps, rounds 12, identical=1, evals_frac=0.998426
+nytimes-256-angular N=290000 D=256 M=1024 pool+prune K=1024 BT=64: median 0.0328s over 5 reps, rounds 12, identical=1, evals_frac=0.998701
+sift-128-euclidean N=1000000 D=128 M=1024 prune: median 0.6229s over 5 reps, rounds 1023, identical=1, evals_frac=0.929698
+sift-128-euclidean N=1000000 D=128 M=1024 pool+prune K=64 BT=16: median 0.0366s over 5 reps, rounds 31, identical=1, evals_frac=0.982282
+sift-128-euclidean N=1000000 D=128 M=1024 pool+prune K=64 BT=32: median 0.0458s over 5 reps, rounds 31, identical=1, evals_frac=0.984855
+sift-128-euclidean N=1000000 D=128 M=1024 pool+prune K=64 BT=64: median 0.0581s over 5 reps, rounds 31, identical=1, evals_frac=0.984050
+sift-128-euclidean N=1000000 D=128 M=1024 pool+prune K=256 BT=16: median 0.0297s over 5 reps, rounds 17, identical=1, evals_frac=0.985315
+sift-128-euclidean N=1000000 D=128 M=1024 pool+prune K=256 BT=32: median 0.0352s over 5 reps, rounds 17, identical=1, evals_frac=0.985441
+sift-128-euclidean N=1000000 D=128 M=1024 pool+prune K=256 BT=64: median 0.0443s over 5 reps, rounds 17, identical=1, evals_frac=0.983430
+sift-128-euclidean N=1000000 D=128 M=1024 pool+prune K=1024 BT=16: median 0.0316s over 5 reps, rounds 11, identical=1, evals_frac=0.985250
+sift-128-euclidean N=1000000 D=128 M=1024 pool+prune K=1024 BT=32: median 0.0353s over 5 reps, rounds 11, identical=1, evals_frac=0.984225
+sift-128-euclidean N=1000000 D=128 M=1024 pool+prune K=1024 BT=64: median 0.0406s over 5 reps, rounds 11, identical=1, evals_frac=0.980894
+fashion-mnist-784-euclidean N=60000 D=784 M=4096 prune: median 1.0938s over 5 reps, rounds 4095, identical=1, evals_frac=0.531879
+fashion-mnist-784-euclidean N=60000 D=784 M=4096 pool+prune K=64 BT=16: median 0.0830s over 5 reps, rounds 77, identical=1, evals_frac=0.930209
+fashion-mnist-784-euclidean N=60000 D=784 M=4096 pool+prune K=64 BT=32: median 0.0705s over 5 reps, rounds 77, identical=1, evals_frac=0.949367
+fashion-mnist-784-euclidean N=60000 D=784 M=4096 pool+prune K=64 BT=64: median 0.0819s over 5 reps, rounds 77, identical=1, evals_frac=0.960257
+fashion-mnist-784-euclidean N=60000 D=784 M=4096 pool+prune K=256 BT=16: median 0.0738s over 5 reps, rounds 27, identical=1, evals_frac=0.933382
+fashion-mnist-784-euclidean N=60000 D=784 M=4096 pool+prune K=256 BT=32: median 0.0626s over 5 reps, rounds 27, identical=1, evals_frac=0.948927
+fashion-mnist-784-euclidean N=60000 D=784 M=4096 pool+prune K=256 BT=64: median 0.0748s over 5 reps, rounds 27, identical=1, evals_frac=0.955745
+fashion-mnist-784-euclidean N=60000 D=784 M=4096 pool+prune K=1024 BT=16: median 0.0998s over 5 reps, rounds 14, identical=1, evals_frac=0.940274
+fashion-mnist-784-euclidean N=60000 D=784 M=4096 pool+prune K=1024 BT=32: median 0.0881s over 5 reps, rounds 14, identical=1, evals_frac=0.953064
+fashion-mnist-784-euclidean N=60000 D=784 M=4096 pool+prune K=1024 BT=64: median 0.0948s over 5 reps, rounds 14, identical=1, evals_frac=0.957710
+gist-960-euclidean N=1000000 D=960 M=4096 prune: median 17.0557s over 5 reps, rounds 4095, identical=1, evals_frac=0.776488
+gist-960-euclidean N=1000000 D=960 M=4096 pool+prune K=64 BT=16: median 1.2809s over 5 reps, rounds 77, identical=1, evals_frac=0.957037
+gist-960-euclidean N=1000000 D=960 M=4096 pool+prune K=64 BT=32: median 1.0335s over 5 reps, rounds 77, identical=1, evals_frac=0.965361
+gist-960-euclidean N=1000000 D=960 M=4096 pool+prune K=64 BT=64: median 0.9948s over 5 reps, rounds 77, identical=1, evals_frac=0.947954
+gist-960-euclidean N=1000000 D=960 M=4096 pool+prune K=256 BT=16: median 1.1517s over 5 reps, rounds 25, identical=1, evals_frac=0.965825
+gist-960-euclidean N=1000000 D=960 M=4096 pool+prune K=256 BT=32: median 0.9426s over 5 reps, rounds 25, identical=1, evals_frac=0.966390
+gist-960-euclidean N=1000000 D=960 M=4096 pool+prune K=256 BT=64: median 0.9597s over 5 reps, rounds 25, identical=1, evals_frac=0.970220
+gist-960-euclidean N=1000000 D=960 M=4096 pool+prune K=1024 BT=16: median 1.0704s over 5 reps, rounds 10, identical=1, evals_frac=0.966930
+gist-960-euclidean N=1000000 D=960 M=4096 pool+prune K=1024 BT=32: median 0.8493s over 5 reps, rounds 10, identical=1, evals_frac=0.968679
+gist-960-euclidean N=1000000 D=960 M=4096 pool+prune K=1024 BT=64: median 0.8088s over 5 reps, rounds 10, identical=1, evals_frac=0.973075
+glove-100-angular N=1183514 D=100 M=4096 prune: median 2.3384s over 5 reps, rounds 4095, identical=1, evals_frac=0.997308
+glove-100-angular N=1183514 D=100 M=4096 pool+prune K=64 BT=16: median 0.1209s over 5 reps, rounds 87, identical=1, evals_frac=0.997983
+glove-100-angular N=1183514 D=100 M=4096 pool+prune K=64 BT=32: median 0.1397s over 5 reps, rounds 87, identical=1, evals_frac=0.998141
+glove-100-angular N=1183514 D=100 M=4096 pool+prune K=64 BT=64: median 0.1586s over 5 reps, rounds 87, identical=1, evals_frac=0.998323
+glove-100-angular N=1183514 D=100 M=4096 pool+prune K=256 BT=16: median 0.0950s over 5 reps, rounds 34, identical=1, evals_frac=0.998032
+glove-100-angular N=1183514 D=100 M=4096 pool+prune K=256 BT=32: median 0.1042s over 5 reps, rounds 34, identical=1, evals_frac=0.998138
+glove-100-angular N=1183514 D=100 M=4096 pool+prune K=256 BT=64: median 0.1184s over 5 reps, rounds 34, identical=1, evals_frac=0.998231
+glove-100-angular N=1183514 D=100 M=4096 pool+prune K=1024 BT=16: median 0.1001s over 5 reps, rounds 18, identical=1, evals_frac=0.998370
+glove-100-angular N=1183514 D=100 M=4096 pool+prune K=1024 BT=32: median 0.1044s over 5 reps, rounds 18, identical=1, evals_frac=0.998444
+glove-100-angular N=1183514 D=100 M=4096 pool+prune K=1024 BT=64: median 0.1094s over 5 reps, rounds 18, identical=1, evals_frac=0.998520
+nytimes-256-angular N=290000 D=256 M=4096 prune: median 1.5286s over 5 reps, rounds 4095, identical=1, evals_frac=0.987125
+nytimes-256-angular N=290000 D=256 M=4096 pool+prune K=64 BT=16: median 0.1209s over 5 reps, rounds 96, identical=1, evals_frac=0.988836
+nytimes-256-angular N=290000 D=256 M=4096 pool+prune K=64 BT=32: median 0.1083s over 5 reps, rounds 96, identical=1, evals_frac=0.989572
+nytimes-256-angular N=290000 D=256 M=4096 pool+prune K=64 BT=64: median 0.1119s over 5 reps, rounds 96, identical=1, evals_frac=0.990659
+nytimes-256-angular N=290000 D=256 M=4096 pool+prune K=256 BT=16: median 0.1010s over 5 reps, rounds 37, identical=1, evals_frac=0.989190
+nytimes-256-angular N=290000 D=256 M=4096 pool+prune K=256 BT=32: median 0.0811s over 5 reps, rounds 37, identical=1, evals_frac=0.989620
+nytimes-256-angular N=290000 D=256 M=4096 pool+prune K=256 BT=64: median 0.0815s over 5 reps, rounds 37, identical=1, evals_frac=0.990396
+nytimes-256-angular N=290000 D=256 M=4096 pool+prune K=1024 BT=16: median 0.1160s over 5 reps, rounds 19, identical=1, evals_frac=0.990308
+nytimes-256-angular N=290000 D=256 M=4096 pool+prune K=1024 BT=32: median 0.0952s over 5 reps, rounds 19, identical=1, evals_frac=0.990702
+nytimes-256-angular N=290000 D=256 M=4096 pool+prune K=1024 BT=64: median 0.0909s over 5 reps, rounds 19, identical=1, evals_frac=0.991214
+sift-128-euclidean N=1000000 D=128 M=4096 prune: median 2.4903s over 5 reps, rounds 4095, identical=1, evals_frac=0.859192
+sift-128-euclidean N=1000000 D=128 M=4096 pool+prune K=64 BT=16: median 0.1200s over 5 reps, rounds 83, identical=1, evals_frac=0.982379
+sift-128-euclidean N=1000000 D=128 M=4096 pool+prune K=64 BT=32: median 0.1396s over 5 reps, rounds 83, identical=1, evals_frac=0.986385
+sift-128-euclidean N=1000000 D=128 M=4096 pool+prune K=64 BT=64: median 0.1587s over 5 reps, rounds 83, identical=1, evals_frac=0.987389
+sift-128-euclidean N=1000000 D=128 M=4096 pool+prune K=256 BT=16: median 0.0963s over 5 reps, rounds 32, identical=1, evals_frac=0.982562
+sift-128-euclidean N=1000000 D=128 M=4096 pool+prune K=256 BT=32: median 0.1083s over 5 reps, rounds 32, identical=1, evals_frac=0.984094
+sift-128-euclidean N=1000000 D=128 M=4096 pool+prune K=256 BT=64: median 0.1238s over 5 reps, rounds 32, identical=1, evals_frac=0.982835
+sift-128-euclidean N=1000000 D=128 M=4096 pool+prune K=1024 BT=16: median 0.1052s over 5 reps, rounds 17, identical=1, evals_frac=0.985013
+sift-128-euclidean N=1000000 D=128 M=4096 pool+prune K=1024 BT=32: median 0.1112s over 5 reps, rounds 17, identical=1, evals_frac=0.987266
+sift-128-euclidean N=1000000 D=128 M=4096 pool+prune K=1024 BT=64: median 0.1170s over 5 reps, rounds 17, identical=1, evals_frac=0.987497
+fashion-mnist-784-euclidean N=60000 D=784 M=16384 prune: median 3.8764s over 5 reps, rounds 16383, identical=1, evals_frac=0.280512
+fashion-mnist-784-euclidean N=60000 D=784 M=16384 pool+prune K=64 BT=16: median 0.3927s over 5 reps, rounds 273, identical=1, evals_frac=0.767750
+fashion-mnist-784-euclidean N=60000 D=784 M=16384 pool+prune K=64 BT=32: median 0.3374s over 5 reps, rounds 273, identical=1, evals_frac=0.818367
+fashion-mnist-784-euclidean N=60000 D=784 M=16384 pool+prune K=64 BT=64: median 0.3731s over 5 reps, rounds 273, identical=1, evals_frac=0.844613
+fashion-mnist-784-euclidean N=60000 D=784 M=16384 pool+prune K=256 BT=16: median 0.3738s over 5 reps, rounds 79, identical=1, evals_frac=0.762378
+fashion-mnist-784-euclidean N=60000 D=784 M=16384 pool+prune K=256 BT=32: median 0.3248s over 5 reps, rounds 79, identical=1, evals_frac=0.812974
+fashion-mnist-784-euclidean N=60000 D=784 M=16384 pool+prune K=256 BT=64: median 0.3501s over 5 reps, rounds 79, identical=1, evals_frac=0.844657
+fashion-mnist-784-euclidean N=60000 D=784 M=16384 pool+prune K=1024 BT=16: median 0.4331s over 5 reps, rounds 29, identical=1, evals_frac=0.778954
+fashion-mnist-784-euclidean N=60000 D=784 M=16384 pool+prune K=1024 BT=32: median 0.3822s over 5 reps, rounds 29, identical=1, evals_frac=0.822451
+fashion-mnist-784-euclidean N=60000 D=784 M=16384 pool+prune K=1024 BT=64: median 0.3975s over 5 reps, rounds 29, identical=1, evals_frac=0.847218
+gist-960-euclidean N=1000000 D=960 M=16384 prune: median 69.0843s over 5 reps, rounds 16383, identical=1, evals_frac=0.814700
+gist-960-euclidean N=1000000 D=960 M=16384 pool+prune K=64 BT=16: median 4.9453s over 5 reps, rounds 276, identical=1, evals_frac=0.978395
+gist-960-euclidean N=1000000 D=960 M=16384 pool+prune K=64 BT=32: median 3.9260s over 5 reps, rounds 276, identical=1, evals_frac=0.981700
+gist-960-euclidean N=1000000 D=960 M=16384 pool+prune K=64 BT=64: median 3.6637s over 5 reps, rounds 276, identical=1, evals_frac=0.977096
+gist-960-euclidean N=1000000 D=960 M=16384 pool+prune K=256 BT=16: median 4.7791s over 5 reps, rounds 78, identical=1, evals_frac=0.980827
+gist-960-euclidean N=1000000 D=960 M=16384 pool+prune K=256 BT=32: median 3.8871s over 5 reps, rounds 78, identical=1, evals_frac=0.981814
+gist-960-euclidean N=1000000 D=960 M=16384 pool+prune K=256 BT=64: median 3.7452s over 5 reps, rounds 78, identical=1, evals_frac=0.983762
+gist-960-euclidean N=1000000 D=960 M=16384 pool+prune K=1024 BT=16: median 4.6947s over 5 reps, rounds 26, identical=1, evals_frac=0.982299
+gist-960-euclidean N=1000000 D=960 M=16384 pool+prune K=1024 BT=32: median 3.7126s over 5 reps, rounds 26, identical=1, evals_frac=0.983638
+gist-960-euclidean N=1000000 D=960 M=16384 pool+prune K=1024 BT=64: median 3.4717s over 5 reps, rounds 26, identical=1, evals_frac=0.984891
+glove-100-angular N=1183514 D=100 M=16384 prune: median 9.3738s over 5 reps, rounds 16383, identical=1, evals_frac=0.991360
+glove-100-angular N=1183514 D=100 M=16384 pool+prune K=64 BT=16: median 0.4436s over 5 reps, rounds 282, identical=1, evals_frac=0.992570
+glove-100-angular N=1183514 D=100 M=16384 pool+prune K=64 BT=32: median 0.4975s over 5 reps, rounds 282, identical=1, evals_frac=0.992805
+glove-100-angular N=1183514 D=100 M=16384 pool+prune K=64 BT=64: median 0.5433s over 5 reps, rounds 282, identical=1, evals_frac=0.993086
+glove-100-angular N=1183514 D=100 M=16384 pool+prune K=256 BT=16: median 0.3749s over 5 reps, rounds 85, identical=1, evals_frac=0.992544
+glove-100-angular N=1183514 D=100 M=16384 pool+prune K=256 BT=32: median 0.3925s over 5 reps, rounds 85, identical=1, evals_frac=0.992740
+glove-100-angular N=1183514 D=100 M=16384 pool+prune K=256 BT=64: median 0.4113s over 5 reps, rounds 85, identical=1, evals_frac=0.993093
+glove-100-angular N=1183514 D=100 M=16384 pool+prune K=1024 BT=16: median 0.3922s over 5 reps, rounds 33, identical=1, evals_frac=0.993060
+glove-100-angular N=1183514 D=100 M=16384 pool+prune K=1024 BT=32: median 0.4031s over 5 reps, rounds 33, identical=1, evals_frac=0.993189
+glove-100-angular N=1183514 D=100 M=16384 pool+prune K=1024 BT=64: median 0.4096s over 5 reps, rounds 33, identical=1, evals_frac=0.993365
+nytimes-256-angular N=290000 D=256 M=16384 prune: median 6.1620s over 5 reps, rounds 16383, identical=1, evals_frac=0.955181
+nytimes-256-angular N=290000 D=256 M=16384 pool+prune K=64 BT=16: median 0.4954s over 5 reps, rounds 329, identical=1, evals_frac=0.958128
+nytimes-256-angular N=290000 D=256 M=16384 pool+prune K=64 BT=32: median 0.4206s over 5 reps, rounds 329, identical=1, evals_frac=0.959501
+nytimes-256-angular N=290000 D=256 M=16384 pool+prune K=64 BT=64: median 0.4137s over 5 reps, rounds 329, identical=1, evals_frac=0.960958
+nytimes-256-angular N=290000 D=256 M=16384 pool+prune K=256 BT=16: median 0.4049s over 5 reps, rounds 97, identical=1, evals_frac=0.959245
+nytimes-256-angular N=290000 D=256 M=16384 pool+prune K=256 BT=32: median 0.3184s over 5 reps, rounds 97, identical=1, evals_frac=0.959966
+nytimes-256-angular N=290000 D=256 M=16384 pool+prune K=256 BT=64: median 0.3090s over 5 reps, rounds 97, identical=1, evals_frac=0.960410
+nytimes-256-angular N=290000 D=256 M=16384 pool+prune K=1024 BT=16: median 0.4493s over 5 reps, rounds 36, identical=1, evals_frac=0.960703
+nytimes-256-angular N=290000 D=256 M=16384 pool+prune K=1024 BT=32: median 0.3579s over 5 reps, rounds 36, identical=1, evals_frac=0.961353
+nytimes-256-angular N=290000 D=256 M=16384 pool+prune K=1024 BT=64: median 0.3294s over 5 reps, rounds 36, identical=1, evals_frac=0.962297
+sift-128-euclidean N=1000000 D=128 M=16384 prune: median 9.9272s over 5 reps, rounds 16383, identical=1, evals_frac=0.712967
+sift-128-euclidean N=1000000 D=128 M=16384 pool+prune K=64 BT=16: median 0.4548s over 5 reps, rounds 280, identical=1, evals_frac=0.971089
+sift-128-euclidean N=1000000 D=128 M=16384 pool+prune K=64 BT=32: median 0.5132s over 5 reps, rounds 280, identical=1, evals_frac=0.977192
+sift-128-euclidean N=1000000 D=128 M=16384 pool+prune K=64 BT=64: median 0.5608s over 5 reps, rounds 280, identical=1, evals_frac=0.980313
+sift-128-euclidean N=1000000 D=128 M=16384 pool+prune K=256 BT=16: median 0.3879s over 5 reps, rounds 84, identical=1, evals_frac=0.968990
+sift-128-euclidean N=1000000 D=128 M=16384 pool+prune K=256 BT=32: median 0.4179s over 5 reps, rounds 84, identical=1, evals_frac=0.975012
+sift-128-euclidean N=1000000 D=128 M=16384 pool+prune K=256 BT=64: median 0.4352s over 5 reps, rounds 84, identical=1, evals_frac=0.978949
+sift-128-euclidean N=1000000 D=128 M=16384 pool+prune K=1024 BT=16: median 0.4135s over 5 reps, rounds 32, identical=1, evals_frac=0.972457
+sift-128-euclidean N=1000000 D=128 M=16384 pool+prune K=1024 BT=32: median 0.4269s over 5 reps, rounds 32, identical=1, evals_frac=0.977839
+sift-128-euclidean N=1000000 D=128 M=16384 pool+prune K=1024 BT=64: median 0.4321s over 5 reps, rounds 32, identical=1, evals_frac=0.980509
+sweep done: /home/user/NTU-PP-MiniConf/results/N1/e3cert/*-1204-0137.csv

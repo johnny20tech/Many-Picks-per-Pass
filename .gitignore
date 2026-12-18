@@ -1,0 +1,11 @@
+/Final_Project.pdf
+/code/gpu/fps_gpu
+*.o
+/data/
+/figures/
+/code/gpu/fps_gpu_gemm
+/data
+/data-n1/
+/results/N1/*/seq/
+__pycache__/
+/code/gpu/transpose_cost

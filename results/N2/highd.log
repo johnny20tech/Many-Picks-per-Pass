@@ -1,0 +1,21 @@
+wrote data-n1/hd1536.bin: N=1000000 D=1536 (100 clusters of 10000, eps=0.1)
+wrote data-n1/hd4096.bin: N=250000 D=4096 (100 clusters of 2500, eps=0.1)
+hd1536 N=1000000 D=1536 M=4096 base: median 27.8366s over 5 reps, rounds 4095
+hd1536 N=1000000 D=1536 M=4096 pool K=256 BT=16: median 1.8623s over 5 reps, rounds 38
+SAME hd1536 K=256 BT=16
+hd1536 N=1000000 D=1536 M=4096 pool K=256 BT=32: median 1.2831s over 5 reps, rounds 38
+SAME hd1536 K=256 BT=32
+hd1536 N=1000000 D=1536 M=4096 pool K=1024 BT=16: median 1.8106s over 5 reps, rounds 21
+SAME hd1536 K=1024 BT=16
+hd1536 N=1000000 D=1536 M=4096 pool K=1024 BT=32: median 1.2323s over 5 reps, rounds 21
+SAME hd1536 K=1024 BT=32
+hd4096 N=250000 D=4096 M=4096 base: median 19.1766s over 5 reps, rounds 4095
+hd4096 N=250000 D=4096 M=4096 pool K=256 BT=16: median 1.2876s over 5 reps, rounds 35
+SAME hd4096 K=256 BT=16
+hd4096 N=250000 D=4096 M=4096 pool K=256 BT=32: median 0.8853s over 5 reps, rounds 35
+SAME hd4096 K=256 BT=32
+hd4096 N=250000 D=4096 M=4096 pool K=1024 BT=16: median 1.2426s over 5 reps, rounds 19
+SAME hd4096 K=1024 BT=16
+hd4096 N=250000 D=4096 M=4096 pool K=1024 BT=32: median 0.8644s over 5 reps, rounds 19
+SAME hd4096 K=1024 BT=32
+N2C DONE

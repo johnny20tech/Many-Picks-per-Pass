@@ -1,0 +1,6 @@
+dataset,N,D,M,method,K,BT,device,threads,rep,time_s,rounds,identical,t_select,t_pairs,t_greedy,t_flush,evals_frac
+sift-128-euclidean,1000000,128,4096,lib:coresets,,,rtx5080,,0,2.950764,4096,1,,,,,
+sift-128-euclidean,1000000,128,4096,lib:coresets,,,rtx5080,,1,2.949730,4096,1,,,,,
+sift-128-euclidean,1000000,128,4096,lib:coresets,,,rtx5080,,2,2.949142,4096,1,,,,,
+sift-128-euclidean,1000000,128,4096,lib:coresets,,,rtx5080,,3,2.949474,4096,1,,,,,
+sift-128-euclidean,1000000,128,4096,lib:coresets,,,rtx5080,,4,2.948943,4096,1,,,,,

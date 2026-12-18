@@ -1,0 +1,11 @@
+fashion-mnist-784-euclidean N=60000 D=784 M=16384 base: median 3.8848s over 5 reps, rounds 16383, identical=1
+fashion-mnist-784-euclidean N=60000 D=784 M=16384 base/fused: median 3.4278s over 5 reps, rounds 16383, identical=1
+gist-960-euclidean N=1000000 D=960 M=16384 base: median 69.6776s over 5 reps, rounds 16383, identical=1
+gist-960-euclidean N=1000000 D=960 M=16384 base/fused: median 68.9813s over 5 reps, rounds 16383, identical=1
+glove-100-angular N=1183514 D=100 M=16384 base: median 9.1868s over 5 reps, rounds 16383, identical=1
+glove-100-angular N=1183514 D=100 M=16384 base/fused: median 8.6081s over 5 reps, rounds 16383, identical=1
+nytimes-256-angular N=290000 D=256 M=16384 base: median 5.9172s over 5 reps, rounds 16383, identical=1
+nytimes-256-angular N=290000 D=256 M=16384 base/fused: median 5.4294s over 5 reps, rounds 16383, identical=1
+sift-128-euclidean N=1000000 D=128 M=16384 base: median 9.7892s over 5 reps, rounds 16383, identical=1
+sift-128-euclidean N=1000000 D=128 M=16384 base/fused: median 9.2505s over 5 reps, rounds 16383, identical=1
+n3 fused done: /home/user/NTU-PP-MiniConf/results/N3/fused/*-1204-1523.csv

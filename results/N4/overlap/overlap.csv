@@ -1,0 +1,169 @@
+gpu,dataset,M,K,setting,method,picks,first,same_pos,in_set,after_in_set
+RTX 5080,fashion,1024,1024,fashion-mnist-784-euclidean-M1024-K1024-BT16,dot,1024,453,0.9668,1.0,1.0
+RTX 5080,fashion,1024,1024,fashion-mnist-784-euclidean-M1024-K1024-BT32,dot,1024,453,0.9668,1.0,1.0
+RTX 5080,fashion,1024,1024,fashion-mnist-784-euclidean-M1024-K1024-BT64,dot,1024,453,0.9668,1.0,1.0
+RTX 5080,fashion,1024,256,fashion-mnist-784-euclidean-M1024-K256-BT16,dot,1024,453,0.9633,1.0,1.0
+RTX 5080,fashion,1024,256,fashion-mnist-784-euclidean-M1024-K256-BT32,dot,1024,453,0.9633,1.0,1.0
+RTX 5080,fashion,1024,256,fashion-mnist-784-euclidean-M1024-K256-BT64,dot,1024,453,0.9633,1.0,1.0
+RTX 5080,fashion,16384,1024,fashion-mnist-784-euclidean-M16384-K1024-BT16,dot,16384,453,0.7868,0.9999,0.9999
+RTX 5080,fashion,16384,1024,fashion-mnist-784-euclidean-M16384-K1024-BT32,dot,16384,453,0.7868,0.9999,0.9999
+RTX 5080,fashion,16384,1024,fashion-mnist-784-euclidean-M16384-K1024-BT64,dot,16384,453,0.7868,0.9999,0.9999
+RTX 5080,fashion,16384,256,fashion-mnist-784-euclidean-M16384-K256-BT16,dot,16384,453,0.783,0.9999,0.9999
+RTX 5080,fashion,16384,256,fashion-mnist-784-euclidean-M16384-K256-BT32,dot,16384,453,0.783,0.9999,0.9999
+RTX 5080,fashion,16384,256,fashion-mnist-784-euclidean-M16384-K256-BT64,dot,16384,453,0.783,0.9999,0.9999
+RTX 5080,fashion,4096,1024,fashion-mnist-784-euclidean-M4096-K1024-BT16,dot,4096,453,0.9355,1.0,1.0
+RTX 5080,fashion,4096,1024,fashion-mnist-784-euclidean-M4096-K1024-BT32,dot,4096,453,0.9355,1.0,1.0
+RTX 5080,fashion,4096,1024,fashion-mnist-784-euclidean-M4096-K1024-BT64,dot,4096,453,0.9355,1.0,1.0
+RTX 5080,fashion,4096,256,fashion-mnist-784-euclidean-M4096-K256-BT16,dot,4096,453,0.933,1.0,1.0
+RTX 5080,fashion,4096,256,fashion-mnist-784-euclidean-M4096-K256-BT32,dot,4096,453,0.933,1.0,1.0
+RTX 5080,fashion,4096,256,fashion-mnist-784-euclidean-M4096-K256-BT64,dot,4096,453,0.933,1.0,1.0
+RTX 5080,gist,1024,1024,gist-960-euclidean-M1024-K1024-BT16,dot,1024,244,0.9949,1.0,1.0
+RTX 5080,gist,1024,1024,gist-960-euclidean-M1024-K1024-BT32,dot,1024,244,0.9949,1.0,1.0
+RTX 5080,gist,1024,1024,gist-960-euclidean-M1024-K1024-BT64,dot,1024,244,0.9949,1.0,1.0
+RTX 5080,gist,1024,256,gist-960-euclidean-M1024-K256-BT16,dot,1024,244,0.9949,1.0,1.0
+RTX 5080,gist,1024,256,gist-960-euclidean-M1024-K256-BT32,dot,1024,244,0.9949,1.0,1.0
+RTX 5080,gist,1024,256,gist-960-euclidean-M1024-K256-BT64,dot,1024,244,0.9949,1.0,1.0
+RTX 5080,gist,16384,1024,gist-960-euclidean-M16384-K1024-BT16,dot,16384,244,0.8922,1.0,1.0
+RTX 5080,gist,16384,1024,gist-960-euclidean-M16384-K1024-BT32,dot,16384,244,0.8922,1.0,1.0
+RTX 5080,gist,16384,1024,gist-960-euclidean-M16384-K1024-BT64,dot,16384,244,0.8922,1.0,1.0
+RTX 5080,gist,16384,256,gist-960-euclidean-M16384-K256-BT16,dot,16384,244,0.8912,1.0,1.0
+RTX 5080,gist,16384,256,gist-960-euclidean-M16384-K256-BT32,dot,16384,244,0.8912,1.0,1.0
+RTX 5080,gist,16384,256,gist-960-euclidean-M16384-K256-BT64,dot,16384,244,0.8912,1.0,1.0
+RTX 5080,gist,4096,1024,gist-960-euclidean-M4096-K1024-BT16,dot,4096,244,0.9764,1.0,1.0
+RTX 5080,gist,4096,1024,gist-960-euclidean-M4096-K1024-BT32,dot,4096,244,0.9764,1.0,1.0
+RTX 5080,gist,4096,1024,gist-960-euclidean-M4096-K1024-BT64,dot,4096,244,0.9764,1.0,1.0
+RTX 5080,gist,4096,256,gist-960-euclidean-M4096-K256-BT16,dot,4096,244,0.9743,1.0,1.0
+RTX 5080,gist,4096,256,gist-960-euclidean-M4096-K256-BT32,dot,4096,244,0.9743,1.0,1.0
+RTX 5080,gist,4096,256,gist-960-euclidean-M4096-K256-BT64,dot,4096,244,0.9743,1.0,1.0
+RTX 5080,glove,1024,1024,glove-100-angular-M1024-K1024-BT16,dot,1024,none,1.0,1.0,1.0
+RTX 5080,glove,1024,1024,glove-100-angular-M1024-K1024-BT32,dot,1024,none,1.0,1.0,1.0
+RTX 5080,glove,1024,1024,glove-100-angular-M1024-K1024-BT64,dot,1024,none,1.0,1.0,1.0
+RTX 5080,glove,1024,256,glove-100-angular-M1024-K256-BT16,dot,1024,none,1.0,1.0,1.0
+RTX 5080,glove,1024,256,glove-100-angular-M1024-K256-BT32,dot,1024,none,1.0,1.0,1.0
+RTX 5080,glove,1024,256,glove-100-angular-M1024-K256-BT64,dot,1024,none,1.0,1.0,1.0
+RTX 5080,glove,16384,1024,glove-100-angular-M16384-K1024-BT16,dot,16384,1393,0.9627,1.0,1.0
+RTX 5080,glove,16384,1024,glove-100-angular-M16384-K1024-BT32,dot,16384,1393,0.9627,1.0,1.0
+RTX 5080,glove,16384,1024,glove-100-angular-M16384-K1024-BT64,dot,16384,1393,0.9627,1.0,1.0
+RTX 5080,glove,16384,256,glove-100-angular-M16384-K256-BT16,dot,16384,1393,0.9627,1.0,1.0
+RTX 5080,glove,16384,256,glove-100-angular-M16384-K256-BT32,dot,16384,1393,0.9627,1.0,1.0
+RTX 5080,glove,16384,256,glove-100-angular-M16384-K256-BT64,dot,16384,1393,0.9627,1.0,1.0
+RTX 5080,glove,4096,1024,glove-100-angular-M4096-K1024-BT16,dot,4096,1393,0.9882,1.0,1.0
+RTX 5080,glove,4096,1024,glove-100-angular-M4096-K1024-BT32,dot,4096,1393,0.9882,1.0,1.0
+RTX 5080,glove,4096,1024,glove-100-angular-M4096-K1024-BT64,dot,4096,1393,0.9882,1.0,1.0
+RTX 5080,glove,4096,256,glove-100-angular-M4096-K256-BT16,dot,4096,1393,0.9874,1.0,1.0
+RTX 5080,glove,4096,256,glove-100-angular-M4096-K256-BT32,dot,4096,1393,0.9874,1.0,1.0
+RTX 5080,glove,4096,256,glove-100-angular-M4096-K256-BT64,dot,4096,1393,0.9874,1.0,1.0
+RTX 5080,nytimes,1024,1024,nytimes-256-angular-M1024-K1024-BT16,dot,1024,762,0.9924,1.0,1.0
+RTX 5080,nytimes,1024,1024,nytimes-256-angular-M1024-K1024-BT32,dot,1024,762,0.9924,1.0,1.0
+RTX 5080,nytimes,1024,1024,nytimes-256-angular-M1024-K1024-BT64,dot,1024,762,0.9924,1.0,1.0
+RTX 5080,nytimes,1024,256,nytimes-256-angular-M1024-K256-BT16,dot,1024,762,0.9924,1.0,1.0
+RTX 5080,nytimes,1024,256,nytimes-256-angular-M1024-K256-BT32,dot,1024,762,0.9924,1.0,1.0
+RTX 5080,nytimes,1024,256,nytimes-256-angular-M1024-K256-BT64,dot,1024,762,0.9924,1.0,1.0
+RTX 5080,nytimes,16384,1024,nytimes-256-angular-M16384-K1024-BT16,dot,16384,762,0.9282,0.9999,0.9999
+RTX 5080,nytimes,16384,1024,nytimes-256-angular-M16384-K1024-BT32,dot,16384,762,0.9282,0.9999,0.9999
+RTX 5080,nytimes,16384,1024,nytimes-256-angular-M16384-K1024-BT64,dot,16384,762,0.9282,0.9999,0.9999
+RTX 5080,nytimes,16384,256,nytimes-256-angular-M16384-K256-BT16,dot,16384,762,0.9277,0.9999,0.9999
+RTX 5080,nytimes,16384,256,nytimes-256-angular-M16384-K256-BT32,dot,16384,762,0.9277,0.9999,0.9999
+RTX 5080,nytimes,16384,256,nytimes-256-angular-M16384-K256-BT64,dot,16384,762,0.9277,0.9999,0.9999
+RTX 5080,nytimes,4096,1024,nytimes-256-angular-M4096-K1024-BT16,dot,4096,762,0.9793,1.0,1.0
+RTX 5080,nytimes,4096,1024,nytimes-256-angular-M4096-K1024-BT32,dot,4096,762,0.9793,1.0,1.0
+RTX 5080,nytimes,4096,1024,nytimes-256-angular-M4096-K1024-BT64,dot,4096,762,0.9793,1.0,1.0
+RTX 5080,nytimes,4096,256,nytimes-256-angular-M4096-K256-BT16,dot,4096,762,0.9781,1.0,1.0
+RTX 5080,nytimes,4096,256,nytimes-256-angular-M4096-K256-BT32,dot,4096,762,0.9781,1.0,1.0
+RTX 5080,nytimes,4096,256,nytimes-256-angular-M4096-K256-BT64,dot,4096,762,0.9781,1.0,1.0
+RTX 5080,sift,1024,1024,sift-128-euclidean-M1024-K1024-BT16,dot,1024,none,1.0,1.0,1.0
+RTX 5080,sift,1024,1024,sift-128-euclidean-M1024-K1024-BT32,dot,1024,none,1.0,1.0,1.0
+RTX 5080,sift,1024,1024,sift-128-euclidean-M1024-K1024-BT64,dot,1024,none,1.0,1.0,1.0
+RTX 5080,sift,1024,256,sift-128-euclidean-M1024-K256-BT16,dot,1024,none,1.0,1.0,1.0
+RTX 5080,sift,1024,256,sift-128-euclidean-M1024-K256-BT32,dot,1024,none,1.0,1.0,1.0
+RTX 5080,sift,1024,256,sift-128-euclidean-M1024-K256-BT64,dot,1024,none,1.0,1.0,1.0
+RTX 5080,sift,16384,1024,sift-128-euclidean-M16384-K1024-BT16,dot,16384,none,1.0,1.0,1.0
+RTX 5080,sift,16384,1024,sift-128-euclidean-M16384-K1024-BT32,dot,16384,none,1.0,1.0,1.0
+RTX 5080,sift,16384,1024,sift-128-euclidean-M16384-K1024-BT64,dot,16384,none,1.0,1.0,1.0
+RTX 5080,sift,16384,256,sift-128-euclidean-M16384-K256-BT16,dot,16384,none,1.0,1.0,1.0
+RTX 5080,sift,16384,256,sift-128-euclidean-M16384-K256-BT32,dot,16384,none,1.0,1.0,1.0
+RTX 5080,sift,16384,256,sift-128-euclidean-M16384-K256-BT64,dot,16384,none,1.0,1.0,1.0
+RTX 5080,sift,4096,1024,sift-128-euclidean-M4096-K1024-BT16,dot,4096,none,1.0,1.0,1.0
+RTX 5080,sift,4096,1024,sift-128-euclidean-M4096-K1024-BT32,dot,4096,none,1.0,1.0,1.0
+RTX 5080,sift,4096,1024,sift-128-euclidean-M4096-K1024-BT64,dot,4096,none,1.0,1.0,1.0
+RTX 5080,sift,4096,256,sift-128-euclidean-M4096-K256-BT16,dot,4096,none,1.0,1.0,1.0
+RTX 5080,sift,4096,256,sift-128-euclidean-M4096-K256-BT32,dot,4096,none,1.0,1.0,1.0
+RTX 5080,sift,4096,256,sift-128-euclidean-M4096-K256-BT64,dot,4096,none,1.0,1.0,1.0
+RTX 5080,fashion,1024,1024,fashion-mnist-784-euclidean-M1024-K1024,gemm,1024,453,0.9668,1.0,1.0
+RTX 5080,fashion,1024,1024,fashion-mnist-784-euclidean-M1024-K1024,tf32,1024,453,0.9668,1.0,1.0
+RTX 5080,fashion,1024,256,fashion-mnist-784-euclidean-M1024-K256,gemm,1024,453,0.9633,1.0,1.0
+RTX 5080,fashion,1024,256,fashion-mnist-784-euclidean-M1024-K256,tf32,1024,453,0.9633,1.0,1.0
+RTX 5080,fashion,16384,1024,fashion-mnist-784-euclidean-M16384-K1024,gemm,16384,453,0.7863,0.9999,0.9999
+RTX 5080,fashion,16384,1024,fashion-mnist-784-euclidean-M16384-K1024,tf32,16384,453,0.7863,0.9999,0.9999
+RTX 5080,fashion,16384,256,fashion-mnist-784-euclidean-M16384-K256,gemm,16384,453,0.7825,0.9999,0.9999
+RTX 5080,fashion,16384,256,fashion-mnist-784-euclidean-M16384-K256,tf32,16384,453,0.7825,0.9999,0.9999
+RTX 5080,fashion,4096,1024,fashion-mnist-784-euclidean-M4096-K1024,gemm,4096,453,0.9328,1.0,1.0
+RTX 5080,fashion,4096,1024,fashion-mnist-784-euclidean-M4096-K1024,tf32,4096,453,0.9328,1.0,1.0
+RTX 5080,fashion,4096,256,fashion-mnist-784-euclidean-M4096-K256,gemm,4096,453,0.9303,1.0,1.0
+RTX 5080,fashion,4096,256,fashion-mnist-784-euclidean-M4096-K256,tf32,4096,453,0.9303,1.0,1.0
+RTX 5080,gist,1024,1024,gist-960-euclidean-M1024-K1024,gemm,1024,980,0.9556,1.0,1.0
+RTX 5080,gist,1024,1024,gist-960-euclidean-M1024-K1024,tf32,1024,980,0.9556,1.0,1.0
+RTX 5080,gist,1024,256,gist-960-euclidean-M1024-K256,gemm,1024,none,1.0,1.0,1.0
+RTX 5080,gist,1024,256,gist-960-euclidean-M1024-K256,tf32,1024,none,1.0,1.0,1.0
+RTX 5080,gist,16384,1024,gist-960-euclidean-M16384-K1024,gemm,16384,980,0.9057,1.0,1.0
+RTX 5080,gist,16384,1024,gist-960-euclidean-M16384-K1024,tf32,16384,980,0.9057,1.0,1.0
+RTX 5080,gist,16384,256,gist-960-euclidean-M16384-K256,gemm,16384,1179,0.9034,1.0,1.0
+RTX 5080,gist,16384,256,gist-960-euclidean-M16384-K256,tf32,16384,1179,0.9034,1.0,1.0
+RTX 5080,gist,4096,1024,gist-960-euclidean-M4096-K1024,gemm,4096,980,0.9714,1.0,1.0
+RTX 5080,gist,4096,1024,gist-960-euclidean-M4096-K1024,tf32,4096,980,0.9714,1.0,1.0
+RTX 5080,gist,4096,256,gist-960-euclidean-M4096-K256,gemm,4096,1179,0.9681,1.0,1.0
+RTX 5080,gist,4096,256,gist-960-euclidean-M4096-K256,tf32,4096,1179,0.9681,1.0,1.0
+RTX 5080,glove,1024,1024,glove-100-angular-M1024-K1024,gemm,1024,none,1.0,1.0,1.0
+RTX 5080,glove,1024,1024,glove-100-angular-M1024-K1024,tf32,1024,none,1.0,1.0,1.0
+RTX 5080,glove,1024,256,glove-100-angular-M1024-K256,gemm,1024,none,1.0,1.0,1.0
+RTX 5080,glove,1024,256,glove-100-angular-M1024-K256,tf32,1024,none,1.0,1.0,1.0
+RTX 5080,glove,16384,1024,glove-100-angular-M16384-K1024,gemm,16384,1393,0.9628,1.0,1.0
+RTX 5080,glove,16384,1024,glove-100-angular-M16384-K1024,tf32,16384,1393,0.9628,1.0,1.0
+RTX 5080,glove,16384,256,glove-100-angular-M16384-K256,gemm,16384,1393,0.9628,1.0,1.0
+RTX 5080,glove,16384,256,glove-100-angular-M16384-K256,tf32,16384,1393,0.9628,1.0,1.0
+RTX 5080,glove,4096,1024,glove-100-angular-M4096-K1024,gemm,4096,1393,0.9882,1.0,1.0
+RTX 5080,glove,4096,1024,glove-100-angular-M4096-K1024,tf32,4096,1393,0.9882,1.0,1.0
+RTX 5080,glove,4096,256,glove-100-angular-M4096-K256,gemm,4096,1393,0.9874,1.0,1.0
+RTX 5080,glove,4096,256,glove-100-angular-M4096-K256,tf32,4096,1393,0.9874,1.0,1.0
+RTX 5080,nytimes,1024,1024,nytimes-256-angular-M1024-K1024,gemm,1024,762,0.9924,1.0,1.0
+RTX 5080,nytimes,1024,1024,nytimes-256-angular-M1024-K1024,tf32,1024,762,0.9924,1.0,1.0
+RTX 5080,nytimes,1024,256,nytimes-256-angular-M1024-K256,gemm,1024,762,0.9924,1.0,1.0
+RTX 5080,nytimes,1024,256,nytimes-256-angular-M1024-K256,tf32,1024,762,0.9924,1.0,1.0
+RTX 5080,nytimes,16384,1024,nytimes-256-angular-M16384-K1024,gemm,16384,762,0.9282,0.9999,0.9999
+RTX 5080,nytimes,16384,1024,nytimes-256-angular-M16384-K1024,tf32,16384,762,0.9282,0.9999,0.9999
+RTX 5080,nytimes,16384,256,nytimes-256-angular-M16384-K256,gemm,16384,762,0.9277,0.9999,0.9999
+RTX 5080,nytimes,16384,256,nytimes-256-angular-M16384-K256,tf32,16384,762,0.9277,0.9999,0.9999
+RTX 5080,nytimes,4096,1024,nytimes-256-angular-M4096-K1024,gemm,4096,762,0.9793,1.0,1.0
+RTX 5080,nytimes,4096,1024,nytimes-256-angular-M4096-K1024,tf32,4096,762,0.9793,1.0,1.0
+RTX 5080,nytimes,4096,256,nytimes-256-angular-M4096-K256,gemm,4096,762,0.9781,1.0,1.0
+RTX 5080,nytimes,4096,256,nytimes-256-angular-M4096-K256,tf32,4096,762,0.9781,1.0,1.0
+RTX 5080,sift,1024,1024,sift-128-euclidean-M1024-K1024,gemm,1024,none,1.0,1.0,1.0
+RTX 5080,sift,1024,1024,sift-128-euclidean-M1024-K1024,tf32,1024,none,1.0,1.0,1.0
+RTX 5080,sift,1024,256,sift-128-euclidean-M1024-K256,gemm,1024,none,1.0,1.0,1.0
+RTX 5080,sift,1024,256,sift-128-euclidean-M1024-K256,tf32,1024,none,1.0,1.0,1.0
+RTX 5080,sift,16384,1024,sift-128-euclidean-M16384-K1024,gemm,16384,none,1.0,1.0,1.0
+RTX 5080,sift,16384,1024,sift-128-euclidean-M16384-K1024,tf32,16384,none,1.0,1.0,1.0
+RTX 5080,sift,16384,256,sift-128-euclidean-M16384-K256,gemm,16384,none,1.0,1.0,1.0
+RTX 5080,sift,16384,256,sift-128-euclidean-M16384-K256,tf32,16384,none,1.0,1.0,1.0
+RTX 5080,sift,4096,1024,sift-128-euclidean-M4096-K1024,gemm,4096,none,1.0,1.0,1.0
+RTX 5080,sift,4096,1024,sift-128-euclidean-M4096-K1024,tf32,4096,none,1.0,1.0,1.0
+RTX 5080,sift,4096,256,sift-128-euclidean-M4096-K256,gemm,4096,none,1.0,1.0,1.0
+RTX 5080,sift,4096,256,sift-128-euclidean-M4096-K256,tf32,4096,none,1.0,1.0,1.0
+H100,fashion,4096,256,fashion-mnist-784-euclidean-K256,dot,4096,453,0.933,1.0,1.0
+H100,fashion,4096,256,fashion-mnist-784-euclidean-K256,gemm,4096,453,0.933,1.0,1.0
+H100,fashion,4096,256,fashion-mnist-784-euclidean-K256,tf32,4096,453,0.938,1.0,1.0
+H100,gist,4096,1024,gist-960-euclidean-K1024,dot,4096,244,0.9764,1.0,1.0
+H100,gist,4096,1024,gist-960-euclidean-K1024,gemm,4096,244,0.9759,1.0,1.0
+H100,gist,4096,1024,gist-960-euclidean-K1024,tf32,4096,147,0.3418,0.9841,0.9835
+H100,gist,4096,256,gist-960-euclidean-K256,dot,4096,244,0.9743,1.0,1.0
+H100,gist,4096,256,gist-960-euclidean-K256,gemm,4096,244,0.9738,1.0,1.0
+H100,gist,4096,256,gist-960-euclidean-K256,tf32,4096,65,0.3465,0.9841,0.9839
+H100,glove,4096,256,glove-100-angular-K256,dot,4096,1393,0.9874,1.0,1.0
+H100,glove,4096,256,glove-100-angular-K256,gemm,4096,1393,0.9874,1.0,1.0
+H100,glove,4096,256,glove-100-angular-K256,tf32,4096,28,0.0,0.0898,0.0838
+H100,nytimes,4096,256,nytimes-256-angular-K256,dot,4096,762,0.9781,1.0,1.0
+H100,nytimes,4096,256,nytimes-256-angular-K256,gemm,4096,762,0.9781,1.0,1.0
+H100,nytimes,4096,256,nytimes-256-angular-K256,tf32,4096,48,0.061,0.2542,0.2455
+H100,sift,4096,256,sift-128-euclidean-K256,dot,4096,none,1.0,1.0,1.0
+H100,sift,4096,256,sift-128-euclidean-K256,gemm,4096,none,1.0,1.0,1.0
+H100,sift,4096,256,sift-128-euclidean-K256,tf32,4096,none,1.0,1.0,1.0

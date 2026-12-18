@@ -1,0 +1,70 @@
+grid-20x20           M= 150 K= 16 none rounds=  20 first=None pos=0/150 set=0 vset=0 rad_ref=1 rad=1
+grid-20x20           M= 150 K= 16 thr  rounds=  92 first=5 pos=140/150 set=82 vset=82 rad_ref=1 rad=1
+grid-20x20           M= 150 K= 16 ord  rounds=  20 first=44 pos=3/150 set=0 vset=0 rad_ref=1 rad=1
+grid-20x20           M= 150 K= 64 none rounds=  10 first=None pos=0/150 set=0 vset=0 rad_ref=1 rad=1
+grid-20x20           M= 150 K= 64 thr  rounds=  35 first=3 pos=144/150 set=76 vset=76 rad_ref=1 rad=1
+grid-20x20           M= 150 K= 64 ord  rounds=  10 first=43 pos=7/150 set=0 vset=0 rad_ref=1 rad=1
+grid-20x20           M= 150 K=256 none rounds=   4 first=None pos=0/150 set=0 vset=0 rad_ref=1 rad=1
+grid-20x20           M= 150 K=256 thr  rounds=   8 first=8 pos=139/150 set=78 vset=78 rad_ref=1 rad=1
+grid-20x20           M= 150 K=256 ord  rounds=   4 first=45 pos=6/150 set=0 vset=0 rad_ref=1 rad=1
+grid-20x20-shuffled  M= 150 K= 16 none rounds=  19 first=None pos=0/150 set=0 vset=0 rad_ref=1 rad=1
+grid-20x20-shuffled  M= 150 K= 16 thr  rounds=  87 first=5 pos=136/150 set=44 vset=44 rad_ref=1 rad=1
+grid-20x20-shuffled  M= 150 K= 16 ord  rounds=  19 first=None pos=0/150 set=0 vset=0 rad_ref=1 rad=1
+grid-20x20-shuffled  M= 150 K= 64 none rounds=   9 first=None pos=0/150 set=0 vset=0 rad_ref=1 rad=1
+grid-20x20-shuffled  M= 150 K= 64 thr  rounds=  34 first=5 pos=141/150 set=80 vset=80 rad_ref=1 rad=1
+grid-20x20-shuffled  M= 150 K= 64 ord  rounds=   8 first=51 pos=74/150 set=14 vset=14 rad_ref=1 rad=1
+grid-20x20-shuffled  M= 150 K=256 none rounds=   4 first=None pos=0/150 set=0 vset=0 rad_ref=1 rad=1
+grid-20x20-shuffled  M= 150 K=256 thr  rounds=  19 first=14 pos=135/150 set=75 vset=75 rad_ref=1 rad=1
+grid-20x20-shuffled  M= 150 K=256 ord  rounds=   4 first=128 pos=8/150 set=0 vset=0 rad_ref=1 rad=1
+int-0to5-3d          M= 100 K= 16 none rounds=  12 first=None pos=0/100 set=0 vset=0 rad_ref=1 rad=1
+int-0to5-3d          M= 100 K= 16 thr  rounds=  70 first=3 pos=94/100 set=22 vset=22 rad_ref=1 rad=1
+int-0to5-3d          M= 100 K= 16 ord  rounds=  11 first=18 pos=56/100 set=5 vset=5 rad_ref=1 rad=1
+int-0to5-3d          M= 100 K= 64 none rounds=   5 first=None pos=0/100 set=0 vset=0 rad_ref=1 rad=1
+int-0to5-3d          M= 100 K= 64 thr  rounds=  40 first=8 pos=91/100 set=46 vset=46 rad_ref=1 rad=1
+int-0to5-3d          M= 100 K= 64 ord  rounds=   5 first=None pos=0/100 set=0 vset=0 rad_ref=1 rad=1
+int-0to3-8d          M= 300 K= 16 none rounds=  29 first=None pos=0/300 set=0 vset=0 rad_ref=4 rad=4
+int-0to3-8d          M= 300 K= 16 thr  rounds= 189 first=7 pos=279/300 set=188 vset=188 rad_ref=4 rad=4
+int-0to3-8d          M= 300 K= 16 ord  rounds=  29 first=25 pos=251/300 set=87 vset=87 rad_ref=4 rad=4
+int-0to3-8d          M= 300 K= 64 none rounds=  13 first=None pos=0/300 set=0 vset=0 rad_ref=4 rad=4
+int-0to3-8d          M= 300 K= 64 thr  rounds=  96 first=10 pos=281/300 set=191 vset=191 rad_ref=4 rad=4
+int-0to3-8d          M= 300 K= 64 ord  rounds=  12 first=7 pos=110/300 set=12 vset=12 rad_ref=4 rad=4
+int-0to3-8d          M= 300 K=256 none rounds=   7 first=None pos=0/300 set=0 vset=0 rad_ref=4 rad=4
+int-0to3-8d          M= 300 K=256 thr  rounds=  12 first=7 pos=283/300 set=210 vset=210 rad_ref=4 rad=4
+int-0to3-8d          M= 300 K=256 ord  rounds=   7 first=40 pos=248/300 set=89 vset=89 rad_ref=4 rad=4
+dup-200x10           M= 150 K= 16 none rounds=  61 first=None pos=0/150 set=0 vset=0 rad_ref=92 rad=92
+dup-200x10           M= 150 K= 16 thr  rounds= 149 first=3 pos=129/150 set=112 vset=1 rad_ref=92 rad=92
+dup-200x10           M= 150 K= 16 ord  rounds=  61 first=None pos=0/150 set=0 vset=0 rad_ref=92 rad=92
+dup-200x10           M= 150 K= 64 none rounds=  27 first=None pos=0/150 set=0 vset=0 rad_ref=92 rad=92
+dup-200x10           M= 150 K= 64 thr  rounds=  35 first=2 pos=147/150 set=130 vset=12 rad_ref=92 rad=95
+dup-200x10           M= 150 K= 64 ord  rounds=  27 first=None pos=0/150 set=0 vset=0 rad_ref=92 rad=92
+dup-200x10           M= 150 K=256 none rounds=  10 first=None pos=0/150 set=0 vset=0 rad_ref=92 rad=92
+dup-200x10           M= 150 K=256 thr  rounds=  11 first=2 pos=148/150 set=128 vset=10 rad_ref=92 rad=95
+dup-200x10           M= 150 K=256 ord  rounds=  10 first=None pos=0/150 set=0 vset=0 rad_ref=92 rad=92
+fp-256               M= 500 K= 16 none rounds=  37 first=None pos=0/500 set=0 vset=0 rad_ref=45 rad=45
+fp-256               M= 500 K= 16 thr  rounds= 344 first=3 pos=495/500 set=132 vset=132 rad_ref=45 rad=46
+fp-256               M= 500 K= 16 ord  rounds=  36 first=87 pos=364/500 set=38 vset=38 rad_ref=45 rad=46
+fp-256               M= 500 K= 64 none rounds=  13 first=None pos=0/500 set=0 vset=0 rad_ref=45 rad=45
+fp-256               M= 500 K= 64 thr  rounds= 104 first=3 pos=481/500 set=111 vset=111 rad_ref=45 rad=46
+fp-256               M= 500 K= 64 ord  rounds=  13 first=13 pos=309/500 set=22 vset=22 rad_ref=45 rad=45
+fp-256               M= 500 K=256 none rounds=   6 first=None pos=0/500 set=0 vset=0 rad_ref=45 rad=45
+fp-256               M= 500 K=256 thr  rounds=   7 first=3 pos=493/500 set=115 vset=115 rad_ref=45 rad=46
+fp-256               M= 500 K=256 ord  rounds=   6 first=92 pos=271/500 set=29 vset=29 rad_ref=45 rad=45
+fp-1024-clustered    M=1000 K= 16 none rounds=  73 first=None pos=0/1000 set=0 vset=0 rad_ref=49 rad=49
+fp-1024-clustered    M=1000 K= 16 thr  rounds= 743 first=5 pos=971/1000 set=160 vset=160 rad_ref=49 rad=49
+fp-1024-clustered    M=1000 K= 16 ord  rounds=  73 first=None pos=0/1000 set=0 vset=0 rad_ref=49 rad=49
+fp-1024-clustered    M=1000 K= 64 none rounds=  24 first=None pos=0/1000 set=0 vset=0 rad_ref=49 rad=49
+fp-1024-clustered    M=1000 K= 64 thr  rounds= 367 first=2 pos=981/1000 set=149 vset=149 rad_ref=49 rad=49
+fp-1024-clustered    M=1000 K= 64 ord  rounds=  24 first=115 pos=330/1000 set=0 vset=0 rad_ref=49 rad=49
+fp-1024-clustered    M=1000 K=256 none rounds=  11 first=None pos=0/1000 set=0 vset=0 rad_ref=49 rad=49
+fp-1024-clustered    M=1000 K=256 thr  rounds=  14 first=8 pos=969/1000 set=157 vset=157 rad_ref=49 rad=49
+fp-1024-clustered    M=1000 K=256 ord  rounds=  11 first=129 pos=145/1000 set=0 vset=0 rad_ref=49 rad=49
+gauss-16d            M= 300 K= 16 none rounds=  27 first=None pos=0/300 set=0 vset=0 rad_ref=18 rad=18
+gauss-16d            M= 300 K= 16 thr  rounds=  27 first=None pos=0/300 set=0 vset=0 rad_ref=18 rad=18
+gauss-16d            M= 300 K= 16 ord  rounds=  27 first=None pos=0/300 set=0 vset=0 rad_ref=18 rad=18
+gauss-16d            M= 300 K= 64 none rounds=  11 first=None pos=0/300 set=0 vset=0 rad_ref=18 rad=18
+gauss-16d            M= 300 K= 64 thr  rounds=  11 first=None pos=0/300 set=0 vset=0 rad_ref=18 rad=18
+gauss-16d            M= 300 K= 64 ord  rounds=  11 first=None pos=0/300 set=0 vset=0 rad_ref=18 rad=18
+gauss-16d            M= 300 K=256 none rounds=   5 first=None pos=0/300 set=0 vset=0 rad_ref=18 rad=18
+gauss-16d            M= 300 K=256 thr  rounds=   5 first=None pos=0/300 set=0 vset=0 rad_ref=18 rad=18
+gauss-16d            M= 300 K=256 ord  rounds=   5 first=None pos=0/300 set=0 vset=0 rad_ref=18 rad=18
+== done ties: /home/user/NTU-PP-MiniConf/results/E9/ablation-ties-1210-1503.csv

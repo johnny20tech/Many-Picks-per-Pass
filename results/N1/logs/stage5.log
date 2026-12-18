@@ -1,0 +1,26 @@
+clusters N=1228800 D=128 M=1024 base: median 0.7466s over 5 reps, rounds 1023, identical=1
+clusters N=1228800 D=128 M=1024 pool K=64 BT=16: median 1.0236s over 5 reps, rounds 1018, identical=1
+clusters N=1228800 D=128 M=1024 pool K=64 BT=32: median 1.2174s over 5 reps, rounds 1018, identical=1
+clusters N=1228800 D=128 M=1024 pool K=64 BT=64: median 2.2266s over 5 reps, rounds 1018, identical=1
+clusters N=1228800 D=128 M=1024 pool K=256 BT=16: median 1.0536s over 5 reps, rounds 1015, identical=1
+clusters N=1228800 D=128 M=1024 pool K=256 BT=32: median 1.2470s over 5 reps, rounds 1015, identical=1
+clusters N=1228800 D=128 M=1024 pool K=256 BT=64: median 2.2436s over 5 reps, rounds 1015, identical=1
+clusters N=1228800 D=128 M=1024 pool K=1024 BT=16: median 0.4236s over 5 reps, rounds 264, identical=1
+clusters N=1228800 D=128 M=1024 pool K=1024 BT=32: median 0.4750s over 5 reps, rounds 264, identical=1
+clusters N=1228800 D=128 M=1024 pool K=1024 BT=64: median 0.7347s over 5 reps, rounds 264, identical=1
+clusters N=1228800 D=128 M=4096 base: median 2.9830s over 5 reps, rounds 4095, identical=1
+clusters N=1228800 D=128 M=4096 pool K=64 BT=16: median 4.0926s over 5 reps, rounds 4067, identical=1
+clusters N=1228800 D=128 M=4096 pool K=64 BT=32: median 4.8635s over 5 reps, rounds 4067, identical=1
+clusters N=1228800 D=128 M=4096 pool K=64 BT=64: median 8.8333s over 5 reps, rounds 4067, identical=1
+clusters N=1228800 D=128 M=4096 pool K=256 BT=16: median 4.2063s over 5 reps, rounds 4046, identical=1
+clusters N=1228800 D=128 M=4096 pool K=256 BT=32: median 4.9743s over 5 reps, rounds 4046, identical=1
+clusters N=1228800 D=128 M=4096 pool K=256 BT=64: median 8.9203s over 5 reps, rounds 4046, identical=1
+clusters N=1228800 D=128 M=4096 pool K=1024 BT=16: median 1.6548s over 5 reps, rounds 1031, identical=1
+clusters N=1228800 D=128 M=4096 pool K=1024 BT=32: median 1.8526s over 5 reps, rounds 1031, identical=1
+clusters N=1228800 D=128 M=4096 pool K=1024 BT=64: median 2.8624s over 5 reps, rounds 1031, identical=1
+sweep done: /home/user/NTU-PP-MiniConf/results/N1/adv/*-1204-0223.csv
+clusters N=1228800 D=128 M=1024 threads=8 (loaded in 0.2s)
+  base           14.9769s   1.00x  IDENTICAL
+  pool K=64      15.0266s   1.00x  rounds 1018  IDENTICAL
+  pool K=256     15.2259s   0.98x  rounds 1015  IDENTICAL
+  pool K=1024     4.1916s   3.57x  rounds 264  IDENTICAL

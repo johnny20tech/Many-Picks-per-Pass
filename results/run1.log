@@ -1,0 +1,30 @@
+data/sift-128-euclidean.bin N=1000000 D=128 M=4096 | base 2.424s (865 GB/s)
+  prune        2.467s  0.98x  evals -18.9% IDENTICAL
+  pool K=256   0.178s 13.60x  rounds 33 IDENTICAL
+  pool+prune K=256   0.228s 10.62x  tile-evals 92.5% IDENTICAL
+  pool K=1024  0.208s 11.67x  rounds 18 IDENTICAL
+  pool+prune K=1024  0.259s  9.36x  tile-evals 94.9% IDENTICAL
+data/glove-100-angular.bin N=1183514 D=100 M=4096 | base 2.273s (853 GB/s)
+  prune        2.317s  0.98x  evals 11.1% IDENTICAL
+  pool K=256   0.170s 13.36x  rounds 35 IDENTICAL
+  pool+prune K=256   0.210s 10.80x  tile-evals 94.7% IDENTICAL
+  pool K=1024  0.184s 12.34x  rounds 19 IDENTICAL
+  pool+prune K=1024  0.226s 10.04x  tile-evals 97.3% IDENTICAL
+data/nytimes-256-angular.bin N=290000 D=256 M=4096 | base 1.457s (835 GB/s)
+  prune        1.505s  0.97x  evals 98.7% IDENTICAL
+  pool K=256   0.161s  9.08x  rounds 38 IDENTICAL
+  pool+prune K=256   0.220s  6.64x  tile-evals 93.5% IDENTICAL
+  pool K=1024  0.180s  8.10x  rounds 20 IDENTICAL
+  pool+prune K=1024  0.263s  5.54x  tile-evals 96.1% IDENTICAL
+data/sift-128-euclidean.bin N=1000000 D=128 M=16384 | base 9.688s (866 GB/s)
+  prune        9.830s  0.99x  evals -7.3% IDENTICAL
+  pool K=256   0.695s 13.95x  rounds 85 IDENTICAL
+  pool+prune K=256   0.917s 10.57x  tile-evals 93.1% IDENTICAL
+  pool K=1024  0.756s 12.81x  rounds 33 IDENTICAL
+  pool+prune K=1024  1.184s  8.18x  tile-evals 95.6% IDENTICAL
+data/fashion-mnist-784-euclidean.bin N=60000 D=784 M=16384 | base 3.791s (813 GB/s)
+  prune        3.778s  1.00x  evals 28.0% IDENTICAL
+  pool K=256   0.566s  6.70x  rounds 80 IDENTICAL
+  pool+prune K=256   0.905s  4.19x  tile-evals 73.5% IDENTICAL
+  pool K=1024  0.676s  5.61x  rounds 30 IDENTICAL
+  pool+prune K=1024  1.044s  3.63x  tile-evals 76.5% IDENTICAL

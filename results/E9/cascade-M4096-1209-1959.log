@@ -1,0 +1,30 @@
+== fashion-mnist-784-euclidean N=60000 D=784 M=4096
+   maxdiv K=256: 37.7s, 27 rounds
+   ref vs maxdiv K=256    first=1474 pos=6 dup_pos=0 set=0 vset=0 prefix1024_set=0 prefix1024_vset=0
+   maxdiv K=1024: 33.7s, 14 rounds
+   ref vs maxdiv K=1024   first=1474 pos=2 dup_pos=0 set=0 vset=0 prefix1024_set=0 prefix1024_vset=0
+   maxdiv K=256 vs 1024   first=3132 pos=4 dup_pos=0 set=0 vset=0 prefix1024_set=0 prefix1024_vset=0
+== nytimes-256-angular N=290000 D=256 M=4096
+   maxdiv K=256: 56.4s, 37 rounds
+   ref vs maxdiv K=256    first=15 pos=306 dup_pos=223 set=226 vset=0 prefix1024_set=65 prefix1024_vset=0
+   maxdiv K=1024: 46.6s, 19 rounds
+   ref vs maxdiv K=1024   first=15 pos=350 dup_pos=265 set=270 vset=0 prefix1024_set=71 prefix1024_vset=0
+   maxdiv K=256 vs 1024   first=53 pos=241 dup_pos=239 set=239 vset=0 prefix1024_set=57 prefix1024_vset=0
+== glove-100-angular N=1183514 D=100 M=4096
+   maxdiv K=256: 97.9s, 34 rounds
+   ref vs maxdiv K=256    first=328 pos=28 dup_pos=0 set=0 vset=0 prefix1024_set=0 prefix1024_vset=0
+   maxdiv K=1024: 106.9s, 18 rounds
+   ref vs maxdiv K=1024   first=1306 pos=28 dup_pos=0 set=0 vset=0 prefix1024_set=0 prefix1024_vset=0
+   maxdiv K=256 vs 1024   first=328 pos=8 dup_pos=0 set=0 vset=0 prefix1024_set=0 prefix1024_vset=0
+== sift-128-euclidean N=1000000 D=128 M=4096
+   maxdiv K=256: 105.3s, 32 rounds
+   ref vs maxdiv K=256    first=227 pos=231 dup_pos=13 set=14 vset=0 prefix1024_set=1 prefix1024_vset=0
+   maxdiv K=1024: 104.1s, 17 rounds
+   ref vs maxdiv K=1024   first=227 pos=231 dup_pos=8 set=9 vset=0 prefix1024_set=1 prefix1024_vset=0
+   maxdiv K=256 vs 1024   first=320 pos=233 dup_pos=12 set=13 vset=0 prefix1024_set=0 prefix1024_vset=0
+== gist-960-euclidean N=1000000 D=960 M=4096
+   maxdiv K=256: 555.9s, 25 rounds
+   ref vs maxdiv K=256    first=113 pos=56 dup_pos=38 set=38 vset=0 prefix1024_set=11 prefix1024_vset=0
+   maxdiv K=1024: 570.9s, 10 rounds
+   ref vs maxdiv K=1024   first=57 pos=54 dup_pos=34 set=34 vset=0 prefix1024_set=14 prefix1024_vset=0
+   maxdiv K=256 vs 1024   first=57 pos=28 dup_pos=26 set=26 vset=0 prefix1024_set=7 prefix1024_vset=0

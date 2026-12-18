@@ -1,0 +1,6 @@
+dataset,N,D,M,method,K,BT,device,threads,rep,time_s,rounds,identical,t_select,t_pairs,t_greedy,t_flush,evals_frac
+gist-960-euclidean,1000000,960,4096,lib:coresets,,,rtx5080,,0,13.628449,4096,0,,,,,
+gist-960-euclidean,1000000,960,4096,lib:coresets,,,rtx5080,,1,13.626961,4096,0,,,,,
+gist-960-euclidean,1000000,960,4096,lib:coresets,,,rtx5080,,2,13.628006,4096,0,,,,,
+gist-960-euclidean,1000000,960,4096,lib:coresets,,,rtx5080,,3,13.628311,4096,0,,,,,
+gist-960-euclidean,1000000,960,4096,lib:coresets,,,rtx5080,,4,13.628353,4096,0,,,,,

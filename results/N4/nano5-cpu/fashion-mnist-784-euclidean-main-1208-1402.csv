@@ -1,0 +1,16 @@
+dataset,N,D,M,method,K,BT,device,threads,rep,time_s,rounds,identical,t_select,t_pairs,t_greedy,t_flush,evals_frac
+fashion-mnist-784-euclidean,60000,784,4096,base,,,xeon-nano5-8,8,0,11.529678,4095,1,,,,,
+fashion-mnist-784-euclidean,60000,784,4096,base,,,xeon-nano5-8,8,1,11.803628,4095,1,,,,,
+fashion-mnist-784-euclidean,60000,784,4096,base,,,xeon-nano5-8,8,2,11.835121,4095,1,,,,,
+fashion-mnist-784-euclidean,60000,784,4096,prune,,,xeon-nano5-8,8,0,6.788181,4095,1,,,,,0.531879
+fashion-mnist-784-euclidean,60000,784,4096,prune,,,xeon-nano5-8,8,1,6.749236,4095,1,,,,,0.531879
+fashion-mnist-784-euclidean,60000,784,4096,prune,,,xeon-nano5-8,8,2,6.691462,4095,1,,,,,0.531879
+fashion-mnist-784-euclidean,60000,784,4096,pool,64,4,xeon-nano5-8,8,0,1.509519,77,1,0.004542,0.042374,0.000633,1.461693,
+fashion-mnist-784-euclidean,60000,784,4096,pool,64,4,xeon-nano5-8,8,1,1.506582,77,1,0.004487,0.042400,0.000640,1.458777,
+fashion-mnist-784-euclidean,60000,784,4096,pool,64,4,xeon-nano5-8,8,2,1.507050,77,1,0.004529,0.042353,0.000624,1.459274,
+fashion-mnist-784-euclidean,60000,784,4096,pool,256,4,xeon-nano5-8,8,0,1.338020,27,1,0.006970,0.033539,0.002379,1.294775,
+fashion-mnist-784-euclidean,60000,784,4096,pool,256,4,xeon-nano5-8,8,1,1.339347,27,1,0.006862,0.033398,0.002385,1.296359,
+fashion-mnist-784-euclidean,60000,784,4096,pool,256,4,xeon-nano5-8,8,2,1.337702,27,1,0.006743,0.033655,0.002415,1.294551,
+fashion-mnist-784-euclidean,60000,784,4096,pool,1024,4,xeon-nano5-8,8,0,1.473312,14,1,0.015483,0.092493,0.008519,1.356460,
+fashion-mnist-784-euclidean,60000,784,4096,pool,1024,4,xeon-nano5-8,8,1,1.472100,14,1,0.014697,0.092410,0.008467,1.356173,
+fashion-mnist-784-euclidean,60000,784,4096,pool,1024,4,xeon-nano5-8,8,2,1.474760,14,1,0.015045,0.092629,0.008436,1.358284,

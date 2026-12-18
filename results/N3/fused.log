@@ -1,0 +1,21 @@
+fashion-mnist-784-euclidean N=60000 D=784 M=1024 base: median 0.2441s over 5 reps, rounds 1023, identical=1
+fashion-mnist-784-euclidean N=60000 D=784 M=1024 base/fused: median 0.2444s over 5 reps, rounds 1023, identical=1
+gist-960-euclidean N=1000000 D=960 M=1024 base: median 4.3508s over 5 reps, rounds 1023, identical=1
+gist-960-euclidean N=1000000 D=960 M=1024 base/fused: median 4.3075s over 5 reps, rounds 1023, identical=1
+glove-100-angular N=1183514 D=100 M=1024 base: median 0.5752s over 5 reps, rounds 1023, identical=1
+glove-100-angular N=1183514 D=100 M=1024 base/fused: median 0.5395s over 5 reps, rounds 1023, identical=1
+nytimes-256-angular N=290000 D=256 M=1024 base: median 0.3701s over 5 reps, rounds 1023, identical=1
+nytimes-256-angular N=290000 D=256 M=1024 base/fused: median 0.3975s over 5 reps, rounds 1023, identical=1
+sift-128-euclidean N=1000000 D=128 M=1024 base: median 0.6127s over 5 reps, rounds 1023, identical=1
+sift-128-euclidean N=1000000 D=128 M=1024 base/fused: median 0.5791s over 5 reps, rounds 1023, identical=1
+fashion-mnist-784-euclidean N=60000 D=784 M=4096 base: median 0.9710s over 5 reps, rounds 4095, identical=1
+fashion-mnist-784-euclidean N=60000 D=784 M=4096 base/fused: median 0.8568s over 5 reps, rounds 4095, identical=1
+gist-960-euclidean N=1000000 D=960 M=4096 base: median 17.4157s over 5 reps, rounds 4095, identical=1
+gist-960-euclidean N=1000000 D=960 M=4096 base/fused: median 17.2426s over 5 reps, rounds 4095, identical=1
+glove-100-angular N=1183514 D=100 M=4096 base: median 2.2974s over 5 reps, rounds 4095, identical=1
+glove-100-angular N=1183514 D=100 M=4096 base/fused: median 2.1547s over 5 reps, rounds 4095, identical=1
+nytimes-256-angular N=290000 D=256 M=4096 base: median 1.4794s over 5 reps, rounds 4095, identical=1
+nytimes-256-angular N=290000 D=256 M=4096 base/fused: median 1.3567s over 5 reps, rounds 4095, identical=1
+sift-128-euclidean N=1000000 D=128 M=4096 base: median 2.4499s over 5 reps, rounds 4095, identical=1
+sift-128-euclidean N=1000000 D=128 M=4096 base/fused: median 2.3144s over 5 reps, rounds 4095, identical=1
+n3 fused done: /home/user/NTU-PP-MiniConf/results/N3/fused/*-1204-1508.csv

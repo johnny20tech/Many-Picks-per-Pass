@@ -1,0 +1,6 @@
+dataset,N,D,M,method,K,BT,device,threads,rep,time_s,rounds,identical,t_select,t_pairs,t_greedy,t_flush,evals_frac
+glove-100-angular,1183514,100,4096,lib:coresets,,,rtx5080,,0,3.387173,4096,0,,,,,
+glove-100-angular,1183514,100,4096,lib:coresets,,,rtx5080,,1,3.385455,4096,0,,,,,
+glove-100-angular,1183514,100,4096,lib:coresets,,,rtx5080,,2,3.384543,4096,0,,,,,
+glove-100-angular,1183514,100,4096,lib:coresets,,,rtx5080,,3,3.388235,4096,0,,,,,
+glove-100-angular,1183514,100,4096,lib:coresets,,,rtx5080,,4,3.387558,4096,0,,,,,

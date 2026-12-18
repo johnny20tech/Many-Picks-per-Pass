@@ -1,0 +1,133 @@
+name, memory.total [MiB], clocks.max.memory [MHz], driver_version
+NVIDIA H100 80GB HBM3, 81559 MiB, 2619 MHz, 550.127.08
+radius2=3075314
+fashion-mnist-784-euclidean N=60000 D=784 M=4096 base/fused: median 0.3546s over 1 reps, rounds 4095
+fashion-mnist-784-euclidean N=60000 D=784 M=4096 pool K=256 BT=16: median 0.0733s over 5 reps, rounds 27
+fashion-mnist-784-euclidean N=60000 D=784 M=4096 pool/ppt2 K=256 BT=16: median 0.1192s over 5 reps, rounds 27
+fashion-mnist-784-euclidean N=60000 D=784 M=4096 pool/ppt4 K=256 BT=16: median 0.1374s over 5 reps, rounds 27
+radius2=3075314
+fashion-mnist-784-euclidean N=60000 D=784 M=4096 pool K=256 BT=32: median 0.0698s over 5 reps, rounds 27
+fashion-mnist-784-euclidean N=60000 D=784 M=4096 pool/ppt2 K=256 BT=32: median 0.0793s over 5 reps, rounds 27
+fashion-mnist-784-euclidean N=60000 D=784 M=4096 pool/ppt4 K=256 BT=32: median 0.0971s over 5 reps, rounds 27
+fashion-mnist-784-euclidean N=60000 D=784 M=4096 pool K=256 BT=64: median 0.0565s over 5 reps, rounds 27
+fashion-mnist-784-euclidean N=60000 D=784 M=4096 pool/ppt2 K=256 BT=64: median 0.0624s over 5 reps, rounds 27
+fashion-mnist-784-euclidean N=60000 D=784 M=4096 pool/ppt4 K=256 BT=64: median 0.0994s over 5 reps, rounds 27
+radius2=3075314
+fashion-mnist-784-euclidean N=60000 D=784 M=4096 pool/gemm K=256 BT=32: median 0.0225s over 5 reps, rounds 27
+radius2=3075314
+fashion-mnist-784-euclidean N=60000 D=784 M=4096 pool/tf32 K=256 BT=32: median 0.0168s over 5 reps, rounds 27
+radius2=3075314
+fashion-mnist-784-euclidean N=60000 D=784 M=4096 pool/dot K=256 BT=32: median 0.0660s over 5 reps, rounds 27
+firstdiff fashion-mnist-784-euclidean K=256 exact: none
+firstdiff fashion-mnist-784-euclidean K=256 gemm: 453
+firstdiff fashion-mnist-784-euclidean K=256 tf32: 453
+firstdiff fashion-mnist-784-euclidean K=256 dot: 453
+radius2=6.54548597
+gist-960-euclidean N=1000000 D=960 M=4096 base/fused: median 4.9785s over 1 reps, rounds 4095
+gist-960-euclidean N=1000000 D=960 M=4096 pool K=256 BT=16: median 0.5838s over 5 reps, rounds 25
+gist-960-euclidean N=1000000 D=960 M=4096 pool/ppt2 K=256 BT=16: median 0.6573s over 5 reps, rounds 25
+gist-960-euclidean N=1000000 D=960 M=4096 pool/ppt4 K=256 BT=16: median 0.7135s over 5 reps, rounds 25
+radius2=6.54548597
+gist-960-euclidean N=1000000 D=960 M=4096 pool K=256 BT=32: median 0.6196s over 5 reps, rounds 25
+gist-960-euclidean N=1000000 D=960 M=4096 pool/ppt2 K=256 BT=32: median 0.7087s over 5 reps, rounds 25
+gist-960-euclidean N=1000000 D=960 M=4096 pool/ppt4 K=256 BT=32: median 0.8020s over 5 reps, rounds 25
+gist-960-euclidean N=1000000 D=960 M=4096 pool K=256 BT=64: median 0.7450s over 5 reps, rounds 25
+gist-960-euclidean N=1000000 D=960 M=4096 pool/ppt2 K=256 BT=64: median 0.8429s over 5 reps, rounds 25
+gist-960-euclidean N=1000000 D=960 M=4096 pool/ppt4 K=256 BT=64: median 0.8115s over 5 reps, rounds 25
+radius2=6.54548597
+gist-960-euclidean N=1000000 D=960 M=4096 pool/gemm K=256 BT=32: median 0.2045s over 5 reps, rounds 25
+radius2=6.54523611
+gist-960-euclidean N=1000000 D=960 M=4096 pool/tf32 K=256 BT=32: median 0.1033s over 5 reps, rounds 25
+radius2=6.54548597
+gist-960-euclidean N=1000000 D=960 M=4096 pool/dot K=256 BT=32: median 0.5616s over 5 reps, rounds 25
+firstdiff gist-960-euclidean K=256 exact: none
+firstdiff gist-960-euclidean K=256 gemm: 244
+firstdiff gist-960-euclidean K=256 tf32: 65
+firstdiff gist-960-euclidean K=256 dot: 244
+gist-960-euclidean N=1000000 D=960 M=4096 pool K=1024 BT=16: median 0.5631s over 5 reps, rounds 10
+gist-960-euclidean N=1000000 D=960 M=4096 pool/ppt2 K=1024 BT=16: median 0.6313s over 5 reps, rounds 10
+gist-960-euclidean N=1000000 D=960 M=4096 pool/ppt4 K=1024 BT=16: median 0.6770s over 5 reps, rounds 10
+radius2=6.54548597
+gist-960-euclidean N=1000000 D=960 M=4096 pool K=1024 BT=32: median 0.5786s over 5 reps, rounds 10
+gist-960-euclidean N=1000000 D=960 M=4096 pool/ppt2 K=1024 BT=32: median 0.6522s over 5 reps, rounds 10
+gist-960-euclidean N=1000000 D=960 M=4096 pool/ppt4 K=1024 BT=32: median 0.7375s over 5 reps, rounds 10
+gist-960-euclidean N=1000000 D=960 M=4096 pool K=1024 BT=64: median 0.6464s over 5 reps, rounds 10
+gist-960-euclidean N=1000000 D=960 M=4096 pool/ppt2 K=1024 BT=64: median 0.7267s over 5 reps, rounds 10
+gist-960-euclidean N=1000000 D=960 M=4096 pool/ppt4 K=1024 BT=64: median 0.6989s over 5 reps, rounds 10
+radius2=6.54548597
+gist-960-euclidean N=1000000 D=960 M=4096 pool/gemm K=1024 BT=32: median 0.1970s over 5 reps, rounds 10
+radius2=6.54523611
+gist-960-euclidean N=1000000 D=960 M=4096 pool/tf32 K=1024 BT=32: median 0.1167s over 5 reps, rounds 10
+radius2=6.54548597
+gist-960-euclidean N=1000000 D=960 M=4096 pool/dot K=1024 BT=32: median 0.5242s over 5 reps, rounds 10
+firstdiff gist-960-euclidean K=1024 exact: none
+firstdiff gist-960-euclidean K=1024 gemm: 244
+firstdiff gist-960-euclidean K=1024 tf32: 147
+firstdiff gist-960-euclidean K=1024 dot: 244
+radius2=1.32754135
+glove-100-angular N=1183514 D=100 M=4096 base/fused: median 0.6575s over 1 reps, rounds 4095
+glove-100-angular N=1183514 D=100 M=4096 pool K=256 BT=16: median 0.0924s over 5 reps, rounds 34
+glove-100-angular N=1183514 D=100 M=4096 pool/ppt2 K=256 BT=16: median 0.1009s over 5 reps, rounds 34
+glove-100-angular N=1183514 D=100 M=4096 pool/ppt4 K=256 BT=16: median 0.1116s over 5 reps, rounds 34
+radius2=1.32754135
+glove-100-angular N=1183514 D=100 M=4096 pool K=256 BT=32: median 0.0939s over 5 reps, rounds 34
+glove-100-angular N=1183514 D=100 M=4096 pool/ppt2 K=256 BT=32: median 0.1031s over 5 reps, rounds 34
+glove-100-angular N=1183514 D=100 M=4096 pool/ppt4 K=256 BT=32: median 0.1149s over 5 reps, rounds 34
+glove-100-angular N=1183514 D=100 M=4096 pool K=256 BT=64: median 0.1032s over 5 reps, rounds 34
+glove-100-angular N=1183514 D=100 M=4096 pool/ppt2 K=256 BT=64: median 0.1096s over 5 reps, rounds 34
+glove-100-angular N=1183514 D=100 M=4096 pool/ppt4 K=256 BT=64: median 0.1254s over 5 reps, rounds 34
+radius2=1.32754135
+glove-100-angular N=1183514 D=100 M=4096 pool/gemm K=256 BT=32: median 0.0612s over 5 reps, rounds 34
+radius2=1.32729757
+glove-100-angular N=1183514 D=100 M=4096 pool/tf32 K=256 BT=32: median 0.0491s over 5 reps, rounds 34
+radius2=1.32754135
+glove-100-angular N=1183514 D=100 M=4096 pool/dot K=256 BT=32: median 0.0879s over 5 reps, rounds 34
+firstdiff glove-100-angular K=256 exact: none
+firstdiff glove-100-angular K=256 gemm: 1393
+firstdiff glove-100-angular K=256 tf32: 28
+firstdiff glove-100-angular K=256 dot: 1393
+radius2=1.60386479
+nytimes-256-angular N=290000 D=256 M=4096 base/fused: median 0.4726s over 1 reps, rounds 4095
+nytimes-256-angular N=290000 D=256 M=4096 pool K=256 BT=16: median 0.0704s over 5 reps, rounds 37
+nytimes-256-angular N=290000 D=256 M=4096 pool/ppt2 K=256 BT=16: median 0.0878s over 5 reps, rounds 37
+nytimes-256-angular N=290000 D=256 M=4096 pool/ppt4 K=256 BT=16: median 0.1045s over 5 reps, rounds 37
+radius2=1.60386479
+nytimes-256-angular N=290000 D=256 M=4096 pool K=256 BT=32: median 0.0774s over 5 reps, rounds 37
+nytimes-256-angular N=290000 D=256 M=4096 pool/ppt2 K=256 BT=32: median 0.0897s over 5 reps, rounds 37
+nytimes-256-angular N=290000 D=256 M=4096 pool/ppt4 K=256 BT=32: median 0.0987s over 5 reps, rounds 37
+nytimes-256-angular N=290000 D=256 M=4096 pool K=256 BT=64: median 0.0884s over 5 reps, rounds 37
+nytimes-256-angular N=290000 D=256 M=4096 pool/ppt2 K=256 BT=64: median 0.0981s over 5 reps, rounds 37
+nytimes-256-angular N=290000 D=256 M=4096 pool/ppt4 K=256 BT=64: median 0.1068s over 5 reps, rounds 37
+radius2=1.60386479
+nytimes-256-angular N=290000 D=256 M=4096 pool/gemm K=256 BT=32: median 0.0396s over 5 reps, rounds 37
+radius2=1.60418952
+nytimes-256-angular N=290000 D=256 M=4096 pool/tf32 K=256 BT=32: median 0.0312s over 5 reps, rounds 37
+radius2=1.60386479
+nytimes-256-angular N=290000 D=256 M=4096 pool/dot K=256 BT=32: median 0.0728s over 5 reps, rounds 37
+firstdiff nytimes-256-angular K=256 exact: none
+firstdiff nytimes-256-angular K=256 gemm: 762
+firstdiff nytimes-256-angular K=256 tf32: 48
+firstdiff nytimes-256-angular K=256 dot: 762
+radius2=132929
+sift-128-euclidean N=1000000 D=128 M=4096 base/fused: median 0.6849s over 1 reps, rounds 4095
+sift-128-euclidean N=1000000 D=128 M=4096 pool K=256 BT=16: median 0.0931s over 5 reps, rounds 32
+sift-128-euclidean N=1000000 D=128 M=4096 pool/ppt2 K=256 BT=16: median 0.1047s over 5 reps, rounds 32
+sift-128-euclidean N=1000000 D=128 M=4096 pool/ppt4 K=256 BT=16: median 0.1127s over 5 reps, rounds 32
+radius2=132929
+sift-128-euclidean N=1000000 D=128 M=4096 pool K=256 BT=32: median 0.0997s over 5 reps, rounds 32
+sift-128-euclidean N=1000000 D=128 M=4096 pool/ppt2 K=256 BT=32: median 0.1118s over 5 reps, rounds 32
+sift-128-euclidean N=1000000 D=128 M=4096 pool/ppt4 K=256 BT=32: median 0.1258s over 5 reps, rounds 32
+sift-128-euclidean N=1000000 D=128 M=4096 pool K=256 BT=64: median 0.1115s over 5 reps, rounds 32
+sift-128-euclidean N=1000000 D=128 M=4096 pool/ppt2 K=256 BT=64: median 0.1241s over 5 reps, rounds 32
+sift-128-euclidean N=1000000 D=128 M=4096 pool/ppt4 K=256 BT=64: median 0.1347s over 5 reps, rounds 32
+radius2=132929
+sift-128-euclidean N=1000000 D=128 M=4096 pool/gemm K=256 BT=32: median 0.0575s over 5 reps, rounds 32
+radius2=132929
+sift-128-euclidean N=1000000 D=128 M=4096 pool/tf32 K=256 BT=32: median 0.0406s over 5 reps, rounds 32
+radius2=132929
+sift-128-euclidean N=1000000 D=128 M=4096 pool/dot K=256 BT=32: median 0.0928s over 5 reps, rounds 32
+firstdiff sift-128-euclidean K=256 exact: none
+firstdiff sift-128-euclidean K=256 gemm: none
+firstdiff sift-128-euclidean K=256 tf32: none
+firstdiff sift-128-euclidean K=256 dot: none
+N3 part K done (1204-1514)

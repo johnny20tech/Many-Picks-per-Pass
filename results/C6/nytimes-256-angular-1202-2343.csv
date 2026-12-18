@@ -1,0 +1,6 @@
+dataset,N,D,M,method,K,BT,device,threads,rep,time_s,rounds,identical,t_select,t_pairs,t_greedy,t_flush,evals_frac
+nytimes-256-angular,290000,256,4096,lib:coresets,,,rtx5080,,0,1.478925,4096,0,,,,,
+nytimes-256-angular,290000,256,4096,lib:coresets,,,rtx5080,,1,1.479443,4096,0,,,,,
+nytimes-256-angular,290000,256,4096,lib:coresets,,,rtx5080,,2,1.478563,4096,0,,,,,
+nytimes-256-angular,290000,256,4096,lib:coresets,,,rtx5080,,3,1.478994,4096,0,,,,,
+nytimes-256-angular,290000,256,4096,lib:coresets,,,rtx5080,,4,1.479232,4096,0,,,,,

@@ -1,0 +1,31 @@
+fashion-mnist-784-euclidean  K= 256 none   0.7874s rounds=  27 first=None pos=0/4096 set=0 vset=0
+fashion-mnist-784-euclidean  K= 256 thr    0.7891s rounds=  27 first=1474 pos=4/4096 set=0 vset=0
+fashion-mnist-784-euclidean  K= 256 ord    0.7912s rounds=  27 first=None pos=0/4096 set=0 vset=0
+fashion-mnist-784-euclidean  K=1024 none   0.8383s rounds=  14 first=None pos=0/4096 set=0 vset=0
+fashion-mnist-784-euclidean  K=1024 thr    0.8394s rounds=  14 first=1474 pos=4/4096 set=0 vset=0
+fashion-mnist-784-euclidean  K=1024 ord    0.8377s rounds=  14 first=None pos=0/4096 set=0 vset=0
+nytimes-256-angular          K= 256 none   1.2862s rounds=  37 first=None pos=0/4096 set=0 vset=0
+nytimes-256-angular          K= 256 thr    1.2853s rounds=  37 first=15 pos=244/4096 set=237 vset=0
+nytimes-256-angular          K= 256 ord    1.2857s rounds=  37 first=None pos=0/4096 set=0 vset=0
+nytimes-256-angular          K=1024 none   1.1825s rounds=  19 first=None pos=0/4096 set=0 vset=0
+nytimes-256-angular          K=1024 thr    1.1816s rounds=  19 first=2 pos=248/4096 set=237 vset=0
+nytimes-256-angular          K=1024 ord    1.1806s rounds=  19 first=None pos=0/4096 set=0 vset=0
+glove-100-angular            K= 256 none   1.8536s rounds=  34 first=None pos=0/4096 set=0 vset=0
+glove-100-angular            K= 256 thr    1.8541s rounds=  34 first=2482 pos=4/4096 set=0 vset=0
+glove-100-angular            K= 256 ord    1.8517s rounds=  34 first=None pos=0/4096 set=0 vset=0
+glove-100-angular            K=1024 none   1.6237s rounds=  18 first=None pos=0/4096 set=0 vset=0
+glove-100-angular            K=1024 thr    1.6067s rounds=  18 first=2482 pos=12/4096 set=0 vset=0
+glove-100-angular            K=1024 ord    1.5989s rounds=  18 first=None pos=0/4096 set=0 vset=0
+sift-128-euclidean           K= 256 none   2.0062s rounds=  32 first=None pos=0/4096 set=0 vset=0
+sift-128-euclidean           K= 256 thr    2.0073s rounds=  32 first=370 pos=240/4096 set=9 vset=0
+sift-128-euclidean           K= 256 ord    2.0066s rounds=  32 first=None pos=0/4096 set=0 vset=0
+sift-128-euclidean           K=1024 none   1.8085s rounds=  17 first=None pos=0/4096 set=0 vset=0
+sift-128-euclidean           K=1024 thr    1.8629s rounds=  17 first=349 pos=208/4096 set=15 vset=0
+sift-128-euclidean           K=1024 ord    1.8357s rounds=  17 first=None pos=0/4096 set=0 vset=0
+gist-960-euclidean           K= 256 none  15.0272s rounds=  25 first=None pos=0/4096 set=0 vset=0
+gist-960-euclidean           K= 256 thr   15.0271s rounds=  25 first=30 pos=34/4096 set=32 vset=0
+gist-960-euclidean           K= 256 ord   15.0101s rounds=  25 first=None pos=0/4096 set=0 vset=0
+gist-960-euclidean           K=1024 none  13.8954s rounds=  10 first=None pos=0/4096 set=0 vset=0
+gist-960-euclidean           K=1024 thr   13.9153s rounds=  10 first=113 pos=35/4096 set=33 vset=0
+gist-960-euclidean           K=1024 ord   13.9184s rounds=  10 first=None pos=0/4096 set=0 vset=0
+== done real: /home/user/NTU-PP-MiniConf/results/E9/ablation-real-1210-1503.csv

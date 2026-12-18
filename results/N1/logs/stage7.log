@@ -1,0 +1,50 @@
+== build
+Pruning error bound holds for D <= 4096 (relative slack 2.04e-03).
+Pruning underflow and partial-tile regression cases passed.
+== 1. CPU methods against the serial oracle
+all 200 cases IDENTICAL to the serial oracle
+== 2. GPU methods against the CPU serial oracle, 30 synthetic cases
+== 3. real data in /home/user/NTU-PP-MiniConf/data, M=1024
+      fashion-mnist-784-euclidean done
+      gist-960-euclidean done
+      glove-100-angular done
+      nytimes-256-angular done
+      sift-128-euclidean done
+
+PASSED: CPU test, and all 830 GPU pick sequences identical to the CPU reference
+SAME fashion-mnist-784-euclidean M=16384 gpu base
+SAME fashion-mnist-784-euclidean M=16384 gpu prune
+SAME fashion-mnist-784-euclidean M=16384 gpu pool --K 256 --BT 16
+SAME fashion-mnist-784-euclidean M=16384 gpu pool --K 256 --BT 32
+SAME fashion-mnist-784-euclidean M=16384 gpu pool --K 256 --BT 64
+SAME fashion-mnist-784-euclidean M=16384 gpu pool --K 1024 --BT 32
+SAME fashion-mnist-784-euclidean M=16384 gpu pool+prune --K 256 --BT 32
+SAME gist-960-euclidean M=16384 gpu base
+SAME gist-960-euclidean M=16384 gpu prune
+SAME gist-960-euclidean M=16384 gpu pool --K 256 --BT 16
+SAME gist-960-euclidean M=16384 gpu pool --K 256 --BT 32
+SAME gist-960-euclidean M=16384 gpu pool --K 256 --BT 64
+SAME gist-960-euclidean M=16384 gpu pool --K 1024 --BT 32
+SAME gist-960-euclidean M=16384 gpu pool+prune --K 256 --BT 32
+SAME glove-100-angular M=16384 gpu base
+SAME glove-100-angular M=16384 gpu prune
+SAME glove-100-angular M=16384 gpu pool --K 256 --BT 16
+SAME glove-100-angular M=16384 gpu pool --K 256 --BT 32
+SAME glove-100-angular M=16384 gpu pool --K 256 --BT 64
+SAME glove-100-angular M=16384 gpu pool --K 1024 --BT 32
+SAME glove-100-angular M=16384 gpu pool+prune --K 256 --BT 32
+SAME nytimes-256-angular M=16384 gpu base
+SAME nytimes-256-angular M=16384 gpu prune
+SAME nytimes-256-angular M=16384 gpu pool --K 256 --BT 16
+SAME nytimes-256-angular M=16384 gpu pool --K 256 --BT 32
+SAME nytimes-256-angular M=16384 gpu pool --K 256 --BT 64
+SAME nytimes-256-angular M=16384 gpu pool --K 1024 --BT 32
+SAME nytimes-256-angular M=16384 gpu pool+prune --K 256 --BT 32
+SAME sift-128-euclidean M=16384 gpu base
+SAME sift-128-euclidean M=16384 gpu prune
+SAME sift-128-euclidean M=16384 gpu pool --K 256 --BT 16
+SAME sift-128-euclidean M=16384 gpu pool --K 256 --BT 32
+SAME sift-128-euclidean M=16384 gpu pool --K 256 --BT 64
+SAME sift-128-euclidean M=16384 gpu pool --K 1024 --BT 32
+SAME sift-128-euclidean M=16384 gpu pool+prune --K 256 --BT 32
+M=16384 CPU-GPU: 35 comparisons, 0 problems

@@ -1,0 +1,10 @@
+dataset,N,D,M,method,K,BT,device,threads,rep,time_s,rounds,identical,t_select,t_pairs,t_greedy,t_flush,evals_frac
+fashion-mnist-784-euclidean,60000,784,256,base,,,i7-14700-P,8,0,0.970089,255,1,,,,,
+fashion-mnist-784-euclidean,60000,784,256,base,,,i7-14700-P,8,1,0.968148,255,1,,,,,
+fashion-mnist-784-euclidean,60000,784,256,base,,,i7-14700-P,8,2,0.965856,255,1,,,,,
+fashion-mnist-784-euclidean,60000,784,256,pool,64,4,i7-14700-P,8,0,0.075988,12,1,0.000364,0.001529,0.000020,0.074059,
+fashion-mnist-784-euclidean,60000,784,256,pool,64,4,i7-14700-P,8,1,0.075715,12,1,0.000332,0.001524,0.000020,0.073821,
+fashion-mnist-784-euclidean,60000,784,256,pool,64,4,i7-14700-P,8,2,0.074822,12,1,0.000330,0.001484,0.000020,0.072974,
+fashion-mnist-784-euclidean,60000,784,256,pool,256,4,i7-14700-P,8,0,0.067752,8,1,0.000875,0.002892,0.000095,0.063874,
+fashion-mnist-784-euclidean,60000,784,256,pool,256,4,i7-14700-P,8,1,0.067673,8,1,0.000880,0.002974,0.000094,0.063710,
+fashion-mnist-784-euclidean,60000,784,256,pool,256,4,i7-14700-P,8,2,0.067764,8,1,0.000869,0.002939,0.000094,0.063846,

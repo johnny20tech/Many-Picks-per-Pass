@@ -1,0 +1,24 @@
+2026-12-04 01:16:41 start, stages: 0 1 2 3 4 5 6 7 8
+2026-12-04 01:16:41 stage 0 begin
+2026-12-04 01:17:36 stage 0 ok
+2026-12-04 01:17:36 stage 1 begin
+2026-12-04 01:37:04 stage 1 ok
+2026-12-04 01:37:04 stage 2 begin
+2026-12-04 02:20:15 stage 2 ok
+2026-12-04 02:20:15 stage 3 begin
+2026-12-04 02:20:15 stage 3 FAILED (see logs/stage3.log)
+2026-12-04 02:20:15 stage 4 begin
+2026-12-04 02:23:59 stage 4 ok
+2026-12-04 02:23:59 stage 5 begin
+2026-12-04 02:32:55 stage 5 ok
+2026-12-04 02:32:55 stage 6 begin
+2026-12-04 02:33:02 stage 6 ok
+2026-12-04 02:33:02 stage 7 begin
+2026-12-04 02:44:54 stage 7 ok
+2026-12-04 02:44:54 stage 8 begin
+2026-12-04 03:39:21 stage 8 ok
+2026-12-04 03:39:21 all done
+2026-12-04 03:39:46 stage 9 (dot) begin
+2026-12-04 03:57:00 stage 9 (dot) done
+2026-12-04 08:41:19 stage 3 rerun begin
+2026-12-04 09:05:43 stage 3 rerun ok

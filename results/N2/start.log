@@ -1,0 +1,31 @@
+fashion-mnist-784-euclidean N=60000 D=784 M=4096 base: median 0.9721s over 5 reps, rounds 4095
+fashion-mnist-784-euclidean N=60000 D=784 M=4096 pool K=256 BT=32: median 0.0573s over 5 reps, rounds 28, identical=1
+fashion-mnist-784-euclidean N=60000 D=784 M=4096 base: median 0.9718s over 5 reps, rounds 4095
+fashion-mnist-784-euclidean N=60000 D=784 M=4096 pool K=256 BT=32: median 0.0575s over 5 reps, rounds 28, identical=1
+fashion-mnist-784-euclidean N=60000 D=784 M=4096 base: median 0.9715s over 5 reps, rounds 4095
+fashion-mnist-784-euclidean N=60000 D=784 M=4096 pool K=256 BT=32: median 0.0568s over 5 reps, rounds 28, identical=1
+gist-960-euclidean N=1000000 D=960 M=4096 base: median 17.4147s over 5 reps, rounds 4095
+gist-960-euclidean N=1000000 D=960 M=4096 pool K=256 BT=32: median 0.7542s over 5 reps, rounds 24, identical=1
+gist-960-euclidean N=1000000 D=960 M=4096 base: median 17.4135s over 5 reps, rounds 4095
+gist-960-euclidean N=1000000 D=960 M=4096 pool K=256 BT=32: median 0.7390s over 5 reps, rounds 24, identical=1
+gist-960-euclidean N=1000000 D=960 M=4096 base: median 17.4137s over 5 reps, rounds 4095
+gist-960-euclidean N=1000000 D=960 M=4096 pool K=256 BT=32: median 0.7882s over 5 reps, rounds 25, identical=1
+glove-100-angular N=1183514 D=100 M=4096 base: median 2.2963s over 5 reps, rounds 4095
+glove-100-angular N=1183514 D=100 M=4096 pool K=256 BT=32: median 0.0876s over 5 reps, rounds 35, identical=1
+glove-100-angular N=1183514 D=100 M=4096 base: median 2.2957s over 5 reps, rounds 4095
+glove-100-angular N=1183514 D=100 M=4096 pool K=256 BT=32: median 0.0842s over 5 reps, rounds 34, identical=1
+glove-100-angular N=1183514 D=100 M=4096 base: median 2.2967s over 5 reps, rounds 4095
+glove-100-angular N=1183514 D=100 M=4096 pool K=256 BT=32: median 0.0871s over 5 reps, rounds 35, identical=1
+nytimes-256-angular N=290000 D=256 M=4096 base: median 1.4791s over 5 reps, rounds 4095
+nytimes-256-angular N=290000 D=256 M=4096 pool K=256 BT=32: median 0.0714s over 5 reps, rounds 38, identical=1
+nytimes-256-angular N=290000 D=256 M=4096 base: median 1.4785s over 5 reps, rounds 4095
+nytimes-256-angular N=290000 D=256 M=4096 pool K=256 BT=32: median 0.0706s over 5 reps, rounds 37, identical=1
+nytimes-256-angular N=290000 D=256 M=4096 base: median 1.4794s over 5 reps, rounds 4095
+nytimes-256-angular N=290000 D=256 M=4096 pool K=256 BT=32: median 0.0717s over 5 reps, rounds 37, identical=1
+sift-128-euclidean N=1000000 D=128 M=4096 base: median 2.4503s over 5 reps, rounds 4095
+sift-128-euclidean N=1000000 D=128 M=4096 pool K=256 BT=32: median 0.0896s over 5 reps, rounds 33, identical=1
+sift-128-euclidean N=1000000 D=128 M=4096 base: median 2.4491s over 5 reps, rounds 4095
+sift-128-euclidean N=1000000 D=128 M=4096 pool K=256 BT=32: median 0.0861s over 5 reps, rounds 32, identical=1
+sift-128-euclidean N=1000000 D=128 M=4096 base: median 2.4491s over 5 reps, rounds 4095
+sift-128-euclidean N=1000000 D=128 M=4096 pool K=256 BT=32: median 0.0906s over 5 reps, rounds 34, identical=1
+N2D DONE

@@ -1,0 +1,69 @@
+e9_verify: re-check of results/E9/ties-1202-2259.csv (23 rows); max-div 0.21.8, numpy 2.5.5, 2026-12-02 23:35
+
+== grid-20x20: N=400 D=2 M=150
+fps_cpu serial (C11's reference) == numpy reference: True
+library alone (c) + pin check (a): K=16 seed 1: start 99, set != FPS from any start; K=16 seed 2: start 121, set != FPS from any start; K=16 seed 3: start 16, set != FPS from any start; K=64 seed 1: start 99, set != FPS from any start; K=64 seed 2: start 121, set != FPS from any start; K=64 seed 3: start 16, set != FPS from any start; K=256 seed 1: start 99, set != FPS from any start; K=256 seed 2: start 121, set != FPS from any start; K=256 seed 3: start 16, set != FPS from any start
+K= 16: max-div first diff 5 (tie 1, valid FPS 1, 19 rounds) | ours cpu1/cpu7/gpu = 1/1/1 (20 rounds) | C11 row reproduced
+K= 64: max-div first diff 3 (tie 1, valid FPS 1, 10 rounds) | ours cpu1/cpu7/gpu = 1/1/1 (10 rounds) | C11 row reproduced
+K=256: max-div first diff 3 (tie 1, valid FPS 1, 4 rounds) | ours cpu1/cpu7/gpu = 1/1/1 (4 rounds) | C11 row reproduced
+
+== grid-20x20-shuffled: N=400 D=2 M=150
+fps_cpu serial (C11's reference) == numpy reference: True
+library alone (c) + pin check (a): K=16 seed 1: start 99, set != FPS from any start; K=16 seed 2: start 121, set != FPS from any start; K=16 seed 3: start 16, set != FPS from any start; K=64 seed 1: start 99, set != FPS from any start; K=64 seed 2: start 121, set != FPS from any start; K=64 seed 3: start 16, set != FPS from any start; K=256 seed 1: start 99, set != FPS from any start; K=256 seed 2: start 121, set != FPS from any start; K=256 seed 3: start 16, set != FPS from any start
+K= 16: max-div first diff 5 (tie 1, valid FPS 1, 19 rounds) | ours cpu1/cpu7/gpu = 1/1/1 (19 rounds) | C11 row reproduced
+K= 64: max-div first diff 5 (tie 1, valid FPS 1, 8 rounds) | ours cpu1/cpu7/gpu = 1/1/1 (9 rounds) | C11 row reproduced
+K=256: max-div first diff 5 (tie 1, valid FPS 1, 3 rounds) | ours cpu1/cpu7/gpu = 1/1/1 (4 rounds) | C11 row reproduced
+
+== int-0to5-3d: N=216 D=3 M=100
+fps_cpu serial (C11's reference) == numpy reference: True
+library alone (c) + pin check (a): K=16 seed 1: start 99, set != FPS from any start; K=16 seed 2: start 193, set != FPS from any start; K=16 seed 3: start 88, set != FPS from any start; K=64 seed 1: start 99, set != FPS from any start; K=64 seed 2: start 193, set != FPS from any start; K=64 seed 3: start 88, set != FPS from any start
+K= 16: max-div first diff 3 (tie 1, valid FPS 1, 12 rounds) | ours cpu1/cpu7/gpu = 1/1/1 (12 rounds) | C11 row reproduced
+K= 64: max-div first diff 3 (tie 1, valid FPS 1, 5 rounds) | ours cpu1/cpu7/gpu = 1/1/1 (5 rounds) | C11 row reproduced
+
+== int-0to3-8d: N=2000 D=8 M=300
+fps_cpu serial (C11's reference) == numpy reference: True
+library alone (c) + pin check (a): K=16 seed 1: start 99, set != FPS from any start; K=16 seed 2: start 1721, set != FPS from any start; K=16 seed 3: start 16, set != FPS from any start; K=64 seed 1: start 99, set != FPS from any start; K=64 seed 2: start 1721, set != FPS from any start; K=64 seed 3: start 16, set != FPS from any start; K=256 seed 1: start 99, set != FPS from any start; K=256 seed 2: start 1721, set != FPS from any start; K=256 seed 3: start 16, set != FPS from any start
+K= 16: max-div first diff 17 (tie 1, valid FPS 1, 28 rounds) | ours cpu1/cpu7/gpu = 1/1/1 (29 rounds) | C11 row reproduced
+K= 64: max-div first diff 13 (tie 1, valid FPS 1, 12 rounds) | ours cpu1/cpu7/gpu = 1/1/1 (13 rounds) | C11 row reproduced
+K=256: max-div first diff 7 (tie 1, valid FPS 1, 7 rounds) | ours cpu1/cpu7/gpu = 1/1/1 (7 rounds) | C11 row reproduced
+
+== dup-200x10: N=2000 D=16 M=150
+fps_cpu serial (C11's reference) == numpy reference: True
+library alone (c) + pin check (a): K=16 seed 1: start 99, set != FPS from any start; K=16 seed 2: start 1721, set != FPS from any start; K=16 seed 3: start 16, set != FPS from any start; K=64 seed 1: start 99, set != FPS from any start; K=64 seed 2: start 1721, set != FPS from any start; K=64 seed 3: start 16, set != FPS from any start; K=256 seed 1: start 99, set != FPS from any start; K=256 seed 2: start 1721, set != FPS from any start; K=256 seed 3: start 16, set != FPS from any start
+K= 16: max-div first diff 2 (tie 1, valid FPS 1, 62 rounds) | ours cpu1/cpu7/gpu = 1/1/1 (61 rounds) | C11 row reproduced
+K= 64: max-div first diff 2 (tie 1, valid FPS 1, 26 rounds) | ours cpu1/cpu7/gpu = 1/1/1 (27 rounds) | C11 row reproduced
+K=256: max-div first diff 2 (tie 1, valid FPS 1, 10 rounds) | ours cpu1/cpu7/gpu = 1/1/1 (10 rounds) | C11 row reproduced
+
+== fp-256: N=5000 D=256 M=500
+fps_cpu serial (C11's reference) == numpy reference: True
+library alone (c) + pin check (a): K=16 seed 1: start 99, set != FPS from any start; K=16 seed 2: start 721, set != FPS from any start; K=16 seed 3: start 3016, set != FPS from any start; K=64 seed 1: start 99, set != FPS from any start; K=64 seed 2: start 721, set != FPS from any start; K=64 seed 3: start 3016, set != FPS from any start; K=256 seed 1: start 99, set != FPS from any start; K=256 seed 2: start 721, set != FPS from any start; K=256 seed 3: start 3016, set != FPS from any start
+K= 16: max-div first diff 5 (tie 1, valid FPS 1, 38 rounds) | ours cpu1/cpu7/gpu = 1/1/1 (37 rounds) | C11 row reproduced
+K= 64: max-div first diff 5 (tie 1, valid FPS 1, 13 rounds) | ours cpu1/cpu7/gpu = 1/1/1 (13 rounds) | C11 row reproduced
+K=256: max-div first diff 3 (tie 1, valid FPS 1, 5 rounds) | ours cpu1/cpu7/gpu = 1/1/1 (6 rounds) | C11 row reproduced
+
+== fp-1024-clustered: N=10000 D=1024 M=1000
+fps_cpu serial (C11's reference) == numpy reference: True
+library alone (c) + pin check (a): K=16 seed 1: start 99, set != FPS from any start; K=16 seed 2: start 5721, set != FPS from any start; K=16 seed 3: start 8016, set != FPS from any start; K=64 seed 1: start 99, set != FPS from any start; K=64 seed 2: start 5721, set != FPS from any start; K=64 seed 3: start 8016, set != FPS from any start; K=256 seed 1: start 99, set != FPS from any start; K=256 seed 2: start 5721, set != FPS from any start; K=256 seed 3: start 8016, set != FPS from any start
+K= 16: max-div first diff 2 (tie 1, valid FPS 1, 73 rounds) | ours cpu1/cpu7/gpu = 1/1/1 (73 rounds) | C11 row reproduced
+K= 64: max-div first diff 5 (tie 1, valid FPS 1, 24 rounds) | ours cpu1/cpu7/gpu = 1/1/1 (24 rounds) | C11 row reproduced
+K=256: max-div first diff 2 (tie 1, valid FPS 1, 11 rounds) | ours cpu1/cpu7/gpu = 1/1/1 (11 rounds) | C11 row reproduced
+
+== gauss-16d: N=2000 D=16 M=300 (C11's no-tie control)
+fps_cpu serial (C11's reference) == numpy reference: True
+library alone (c) + pin check (a): K=16 seed 1: start 99, set = FPS from [99]; K=16 seed 2: start 1721, set = FPS from [1721]; K=16 seed 3: start 16, set = FPS from [16]; K=64 seed 1: start 99, set = FPS from [99]; K=64 seed 2: start 1721, set = FPS from [1721]; K=64 seed 3: start 16, set = FPS from [16]; K=256 seed 1: start 99, set = FPS from [99]; K=256 seed 2: start 1721, set = FPS from [1721]; K=256 seed 3: start 16, set = FPS from [16]
+K= 16: max-div first diff - (tie -, valid FPS 1, 27 rounds) | ours cpu1/cpu7/gpu = 1/1/1 (27 rounds) | C11 row reproduced
+K= 64: max-div first diff - (tie -, valid FPS 1, 11 rounds) | ours cpu1/cpu7/gpu = 1/1/1 (11 rounds) | C11 row reproduced
+K=256: max-div first diff - (tie -, valid FPS 1, 5 rounds) | ours cpu1/cpu7/gpu = 1/1/1 (5 rounds) | C11 row reproduced
+speed K=  8: same picks 1; rounds ours(K)=45 max-div(K)=45 max-div(K+1)=40; first differing round (round, ours, max-div): vs K None, vs K+1 (6, 8, 9); max-div(K+1)'s extra pick is tau: 1
+speed K= 16: same picks 1; rounds ours(K)=27 max-div(K)=27 max-div(K+1)=26; first differing round (round, ours, max-div): vs K None, vs K+1 (2, 4, 5); max-div(K+1)'s extra pick is tau: 1
+speed K= 32: same picks 1; rounds ours(K)=16 max-div(K)=16 max-div(K+1)=16; first differing round (round, ours, max-div): vs K None, vs K+1 (7, 21, 22); max-div(K+1)'s extra pick is tau: 1
+speed K= 64: same picks 1; rounds ours(K)=11 max-div(K)=11 max-div(K+1)=11; first differing round (round, ours, max-div): vs K None, vs K+1 (6, 36, 37); max-div(K+1)'s extra pick is tau: 1
+speed K=128: same picks 1; rounds ours(K)=8 max-div(K)=8 max-div(K+1)=8; first differing round (round, ours, max-div): vs K None, vs K+1 (6, 63, 64); max-div(K+1)'s extra pick is tau: 1
+speed K=256: same picks 1; rounds ours(K)=5 max-div(K)=5 max-div(K+1)=5; first differing round (round, ours, max-div): vs K None, vs K+1 None
+
+== summary
+C11 rows reproduced in every column: 23/23
+ours: 69/69 pick sequences equal the numpy reference
+pin check: the pinned start changed nothing else in 69/69 runs
+library alone: selected set is not sequential FPS from any start in 60/69 runs; matches from some start in 9
+speed on gauss-16d, K in 8,16,32,64,128,256: rounds ours(K) - max-div(K) = [0, 0, 0, 0, 0, 0]; ours(K) - max-div(K+1) = [5, 1, 0, 0, 0, 0]; same picks in 6/6; extra pick of max-div(K+1) is tau in 5/5

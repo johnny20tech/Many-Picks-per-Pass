@@ -1,0 +1,6 @@
+dataset,N,D,M,method,K,BT,device,threads,rep,time_s,rounds,identical,t_select,t_pairs,t_greedy,t_flush,evals_frac
+fashion-mnist-784-euclidean,60000,784,4096,lib:coresets,,,rtx5080,,0,0.600775,4096,0,,,,,
+fashion-mnist-784-euclidean,60000,784,4096,lib:coresets,,,rtx5080,,1,0.600475,4096,0,,,,,
+fashion-mnist-784-euclidean,60000,784,4096,lib:coresets,,,rtx5080,,2,0.599733,4096,0,,,,,
+fashion-mnist-784-euclidean,60000,784,4096,lib:coresets,,,rtx5080,,3,0.600800,4096,0,,,,,
+fashion-mnist-784-euclidean,60000,784,4096,lib:coresets,,,rtx5080,,4,0.600065,4096,0,,,,,

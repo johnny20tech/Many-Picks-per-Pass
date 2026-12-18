@@ -1,0 +1,35 @@
+Model name:                              Intel(R) Xeon(R) Gold 6242R CPU @ 3.10GHz
+NUMA node0 CPU(s):                       0-19,40-59
+NUMA node1 CPU(s):                       20-39,60-79
+ 16:50:08 up 13 days,  1:07, 21 users,  load average: 11.38, 11.16, 10.53
+== 16:50:08 sift-128-euclidean M=4096, 8 threads on cores 20-39
+ 16:50:08 up 13 days,  1:07, 21 users,  load average: 11.38, 11.16, 10.53
+sift-128-euclidean N=1000000 D=128 M=4096 threads=8 (loaded in 0.3s)
+  base           49.9420s   1.00x  IDENTICAL
+  pool K=1024     2.8121s  17.76x  rounds 17  IDENTICAL
+== 16:52:47 sift-128-euclidean M=4096, 16 threads on cores 20-39
+ 16:52:47 up 13 days,  1:09, 21 users,  load average: 19.40, 14.88, 12.06
+sift-128-euclidean N=1000000 D=128 M=4096 threads=16 (loaded in 0.3s)
+  base           32.9211s   1.00x  IDENTICAL
+  pool K=1024     1.5494s  21.25x  rounds 17  IDENTICAL
+== 16:54:30 sift-128-euclidean M=4096, 20 threads on cores 20-39
+ 16:54:30 up 13 days,  1:11, 21 users,  load average: 24.09, 17.82, 13.40
+sift-128-euclidean N=1000000 D=128 M=4096 threads=20 (loaded in 0.3s)
+  base           30.8369s   1.00x  IDENTICAL
+  pool K=1024     1.2956s  23.80x  rounds 17  IDENTICAL
+== 16:56:07 glove-100-angular M=4096, 8 threads on cores 20-39
+ 16:56:07 up 13 days,  1:13, 21 users,  load average: 28.52, 21.21, 15.08
+glove-100-angular N=1183514 D=100 M=4096 threads=8 (loaded in 0.3s)
+  base           45.6607s   1.00x  IDENTICAL
+  pool K=1024     2.6630s  17.15x  rounds 18  IDENTICAL
+== 16:58:32 glove-100-angular M=4096, 16 threads on cores 20-39
+ 16:58:32 up 13 days,  1:15, 21 users,  load average: 17.78, 19.55, 15.34
+glove-100-angular N=1183514 D=100 M=4096 threads=16 (loaded in 0.3s)
+  base           28.7283s   1.00x  IDENTICAL
+  pool K=1024     1.4257s  20.15x  rounds 18  IDENTICAL
+== 17:00:03 glove-100-angular M=4096, 20 threads on cores 20-39
+ 17:00:03 up 13 days,  1:17, 21 users,  load average: 22.17, 20.53, 16.08
+glove-100-angular N=1183514 D=100 M=4096 threads=20 (loaded in 0.3s)
+  base           27.6108s   1.00x  IDENTICAL
+  pool K=1024     1.2707s  21.73x  rounds 18  IDENTICAL
+== 17:01:30 done, 0 failures

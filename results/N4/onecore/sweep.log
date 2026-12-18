@@ -1,0 +1,36 @@
+== 14:00:12 fashion-mnist-784-euclidean M=4096: waiting for the lock
+fashion-mnist-784-euclidean N=60000 D=784 M=4096 threads=1 (loaded in 0.9s)
+  base           45.9004s   1.00x  IDENTICAL
+  prune          28.1317s   1.63x  evals 53.2%  IDENTICAL
+  pool K=64       6.3402s   7.24x  rounds 77  IDENTICAL
+  pool K=256      5.7484s   7.98x  rounds 27  IDENTICAL
+  pool K=1024     6.2190s   7.38x  rounds 14  IDENTICAL
+== 14:04:50 nytimes-256-angular M=4096: waiting for the lock
+nytimes-256-angular N=290000 D=256 M=4096 threads=1 (loaded in 2.4s)
+  base           89.9710s   1.00x  IDENTICAL
+  prune          88.7845s   1.01x  evals 98.7%  IDENTICAL
+  pool K=64      10.5693s   8.51x  rounds 96  IDENTICAL
+  pool K=256      9.5283s   9.44x  rounds 37  IDENTICAL
+  pool K=1024     8.9147s  10.09x  rounds 19  IDENTICAL
+== 14:15:16 glove-100-angular M=4096: waiting for the lock
+glove-100-angular N=1183514 D=100 M=4096 threads=1 (loaded in 0.3s)
+  base          119.0236s   1.00x  IDENTICAL
+  prune         131.1901s   0.91x  evals 99.7%  IDENTICAL
+  pool K=64      15.7545s   7.55x  rounds 87  IDENTICAL
+  pool K=256     14.2018s   8.38x  rounds 34  IDENTICAL
+  pool K=1024    12.2578s   9.71x  rounds 18  IDENTICAL
+== 14:29:53 sift-128-euclidean M=4096: waiting for the lock
+sift-128-euclidean N=1000000 D=128 M=4096 threads=1 (loaded in 4.8s)
+  base          137.1621s   1.00x  IDENTICAL
+  prune         155.0223s   0.88x  evals 85.9%  IDENTICAL
+  pool K=64      17.1448s   8.00x  rounds 83  IDENTICAL
+  pool K=256     15.3615s   8.93x  rounds 32  IDENTICAL
+  pool K=1024    13.8170s   9.93x  rounds 17  IDENTICAL
+== 14:46:54 gist-960-euclidean M=4096: waiting for the lock
+gist-960-euclidean N=1000000 D=960 M=4096 threads=1 (loaded in 2.3s)
+  base          981.8235s   1.00x  IDENTICAL
+  prune         786.4162s   1.25x  evals 77.6%  IDENTICAL
+  pool K=64     129.8050s   7.56x  rounds 77  IDENTICAL
+  pool K=256    117.0571s   8.39x  rounds 25  IDENTICAL
+  pool K=1024   109.0054s   9.01x  rounds 10  IDENTICAL
+== 16:33:08 done: results/N4/onecore/*-1208-1400.csv, 0 failures

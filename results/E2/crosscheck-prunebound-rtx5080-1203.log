@@ -1,0 +1,19 @@
+# scripts/crosscheck.sh 30 1 (defaults: CPU_CASES=200, M_REAL=1024) on cmlab-pc, RTX 5080 (sm_120, PTX JIT from CUDA 12.4) + i7-14700, under the bench lock; error-bound pruning (3ef7bc2), Dereto, 2026-12-03
+# waiting for /tmp/pp/bench.lock since 2026-12-03 15:40:55
+# lock acquired 2026-12-03 15:41:18; git e2e8a39; NVIDIA GeForce RTX 5080; nvcc release 12.4
+== build
+Pruning error bound holds for D <= 4096 (relative slack 2.04e-03).
+Pruning underflow and partial-tile regression cases passed.
+== 1. CPU methods against the serial oracle
+all 200 cases IDENTICAL to the serial oracle
+== 2. GPU methods against the CPU serial oracle, 30 synthetic cases
+== 3. real data in /home/user/NTU-PP-MiniConf/data, M=1024
+      fashion-mnist-784-euclidean done
+      gist-960-euclidean done
+      glove-100-angular done
+      nytimes-256-angular done
+      sift-128-euclidean done
+
+PASSED: CPU test, and all 830 GPU pick sequences identical to the CPU reference
+exit 0
+# done 2026-12-03 15:47:45

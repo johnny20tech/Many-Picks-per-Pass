@@ -1,0 +1,7 @@
+# ~/.venvs/pp/bin/python scripts/prune_data_check.py data/*.bin (data/ as converted by code/convert_hdf5.py), 2026-12-03 16:04
+fashion-mnist-784-euclidean.bin N=60000 D=784 finite=True min|x|>0=1 (2^0.0) coords below 2^-26: 0, rows merged by zeroing them: 0 -> OK: no distance in (0, 2^-100)
+gist-960-euclidean.bin         N=1000000 D=960 finite=True min|x|>0=0.0001 (2^-13.3) coords below 2^-26: 0, rows merged by zeroing them: 0 -> OK: no distance in (0, 2^-100)
+glove-100-angular.bin          N=1183514 D=100 finite=True min|x|>0=8.36e-10 (2^-30.2) coords below 2^-26: 18, rows merged by zeroing them: 0 -> OK: no distance in (0, 2^-100)
+nytimes-256-angular.bin        N=290000 D=256 finite=True min|x|>0=6.19e-11 (2^-33.9) coords below 2^-26: 12, rows merged by zeroing them: 0 -> OK: no distance in (0, 2^-100)
+sift-128-euclidean.bin         N=1000000 D=128 finite=True min|x|>0=1 (2^0.0) coords below 2^-26: 0, rows merged by zeroing them: 0 -> OK: no distance in (0, 2^-100)
+exit 0

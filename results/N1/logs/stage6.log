@@ -1,0 +1,3 @@
+threads=1 n=67108864 read=16.7 GB/s copy=21.8 GB/s triad=26.0 GB/s (check 6973568801.0 2684354560.0)
+threads=8 n=67108864 read=43.5 GB/s copy=37.5 GB/s triad=38.5 GB/s (check 6973568801.0 2684354560.0)
+threads=20 n=67108864 read=40.4 GB/s copy=30.6 GB/s triad=32.8 GB/s (check 6973568801.0 2684354560.0)

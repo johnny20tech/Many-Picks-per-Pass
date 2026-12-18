@@ -1,0 +1,14 @@
+# scripts/crosscheck.sh 100 2, CPU_CASES=500 M_REAL=4096; fps_gpu built with -arch=sm_86 on RTX 3080 Laptop (nvcc release 13.3), git 8440d87, 2026-12-03 00:17:41
+== build
+== 1. CPU methods against the serial oracle
+all 500 cases IDENTICAL to the serial oracle
+== 2. GPU methods against the CPU serial oracle, 100 synthetic cases
+== 3. real data in /mnt/d/pp/final/data, M=4096
+      fashion-mnist-784-euclidean done
+      gist-960-euclidean done
+      glove-100-angular done
+      nytimes-256-angular done
+      sift-128-euclidean done
+
+PASSED: CPU test, and all 2650 GPU pick sequences identical to the CPU reference
+exit 0

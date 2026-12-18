@@ -1,0 +1,32 @@
+grid-20x20           M= 150 K= 16 first=5 pos=146/150 set=88 vset=88 rad_ref=1 rad_md=1
+grid-20x20           M= 150 K= 64 first=3 pos=148/150 set=90 vset=90 rad_ref=1 rad_md=1
+grid-20x20           M= 150 K=256 first=3 pos=135/150 set=53 vset=53 rad_ref=1 rad_md=1
+grid-20x20           maxdiv K=16 vs 256: pos=147 set=88
+grid-20x20-shuffled  M= 150 K= 16 first=5 pos=141/150 set=75 vset=75 rad_ref=1 rad_md=1
+grid-20x20-shuffled  M= 150 K= 64 first=5 pos=141/150 set=77 vset=77 rad_ref=1 rad_md=1
+grid-20x20-shuffled  M= 150 K=256 first=5 pos=143/150 set=77 vset=77 rad_ref=1 rad_md=1
+grid-20x20-shuffled  maxdiv K=16 vs 256: pos=145 set=82
+int-0to5-3d          M= 100 K= 16 first=3 pos=97/100 set=25 vset=25 rad_ref=1 rad_md=1
+int-0to5-3d          M= 100 K= 64 first=3 pos=95/100 set=38 vset=38 rad_ref=1 rad_md=1
+int-0to5-3d          M= 100 K=256 first=8 pos=88/100 set=49 vset=49 rad_ref=1 rad_md=1
+int-0to5-3d          maxdiv K=16 vs 256: pos=98 set=52
+int-0to3-8d          M= 300 K= 16 first=17 pos=277/300 set=172 vset=172 rad_ref=4 rad_md=4
+int-0to3-8d          M= 300 K= 64 first=13 pos=283/300 set=182 vset=182 rad_ref=4 rad_md=4
+int-0to3-8d          M= 300 K=256 first=7 pos=285/300 set=210 vset=210 rad_ref=4 rad_md=4
+int-0to3-8d          maxdiv K=16 vs 256: pos=289 set=212
+dup-200x10           M= 150 K= 16 first=2 pos=145/150 set=129 vset=3 rad_ref=92 rad_md=93
+dup-200x10           M= 150 K= 64 first=2 pos=145/150 set=140 vset=3 rad_ref=92 rad_md=93
+dup-200x10           M= 150 K=256 first=2 pos=146/150 set=134 vset=8 rad_ref=92 rad_md=92
+dup-200x10           maxdiv K=16 vs 256: pos=148 set=137
+fp-256               M= 500 K= 16 first=5 pos=492/500 set=105 vset=105 rad_ref=45 rad_md=46
+fp-256               M= 500 K= 64 first=5 pos=491/500 set=117 vset=117 rad_ref=45 rad_md=46
+fp-256               M= 500 K=256 first=3 pos=495/500 set=132 vset=132 rad_ref=45 rad_md=46
+fp-256               maxdiv K=16 vs 256: pos=490 set=117
+fp-1024-clustered    M=1000 K= 16 first=2 pos=960/1000 set=44 vset=44 rad_ref=49 rad_md=49
+fp-1024-clustered    M=1000 K= 64 first=5 pos=970/1000 set=75 vset=75 rad_ref=49 rad_md=49
+fp-1024-clustered    M=1000 K=256 first=2 pos=970/1000 set=145 vset=145 rad_ref=49 rad_md=49
+fp-1024-clustered    maxdiv K=16 vs 256: pos=982 set=142
+gauss-16d            M= 300 K= 16 first=None pos=0/300 set=0 vset=0 rad_ref=18 rad_md=18
+gauss-16d            M= 300 K= 64 first=None pos=0/300 set=0 vset=0 rad_ref=18 rad_md=18
+gauss-16d            M= 300 K=256 first=None pos=0/300 set=0 vset=0 rad_ref=18 rad_md=18
+gauss-16d            maxdiv K=16 vs 256: pos=0 set=0
