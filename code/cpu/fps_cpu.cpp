@@ -36,7 +36,7 @@ struct Cand {
 };
 static inline bool better(const Cand& a, const Cand& b) { return a.v > b.v || (a.v == b.v && a.i < b.i); }
 static const Cand NONE = {-INFINITY, INT_MAX};
-// Ablation of the two pool rules (rebuttal, reviewer hvQb W3); --ablate, pool only, default 0 (ours).
+// Ablation of the two pool rules (rebuttal); --ablate, pool only, default 0 (ours).
 //   1 (thr): our (K+1)-th threshold, but candidates compared by distance only: ties go to the first in pool
 //            position (as in MAX-DIV), and a pick must be strictly farther than the threshold.
 //   2 (ord): our (distance, index) order, but MAX-DIV's stop rule: the threshold is the K-th pool distance at the

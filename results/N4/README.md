@@ -1,14 +1,14 @@
 # N4：rebuttal 補做的實驗（12/08，完成）
 
-起因：OpenReview 五份審稿（6、6、7、8、8）。三個共同問題：確切性（exactness）實際有什麼用、演算法加速與平行加速要分開、
+起因：審稿意見的三個共同問題：確切性（exactness）實際有什麼用、演算法加速與平行加速要分開、
 CPU 結果是否只因工作站單通道記憶體（44.8 GB/s）而偏高。腳本：`scripts/sweep_cpu.sh`（沿用，改環境變數）、
 `scripts/n4_nano5_cpu.sbatch`、`scripts/n4_overlap.py`。
 
-| 目錄 | 內容 | 回應哪位審稿人 | 狀態 |
+| 目錄 | 內容 | 回應的審稿問題 | 狀態 |
 |---|---|---|---|
-| `onecore/` | 實驗 1：工作站 1 個 P-core（`PCORES=0`，device `i7-14700-P1`），五個 data set，M=4096，base、prune、pool K=64/256/1024，3 次取中位數，設定同 E4b / Table 5 | 2NMJ MW2（演算法 vs 平行加速）、hvQb Q2（1 核是否為 sequential SOTA） | 完成（12/08 14:00–16:33，0 failures） |
-| `nano5-cpu/` | 實驗 2：Nano5 H100 節點的 CPU（Xeon Platinum 8480+，2 socket × 56 核，每 socket 8 通道 DDR5），8 執行緒、記憶體綁同一 NUMA node；設定同 Table 5，另加 SIFT M=1024 K=256 的 1/2/4/8 執行緒擴展（同 Figure 5） | 2NMJ MW3、Beed W2、bZGG（硬體相依、單通道） | 完成（job 521519，hgpn06，0 failures） |
-| `overlap/` | 實驗 3：已存的非確切序列（RTX 5080 的 dot、SGEMM、TF32 設定；H100 的 dot、SGEMM、TF32）與同設定 exact 序列比較：第一個不同的 pick、之後逐位置相同的比例、子集重疊比例 | 2NMJ MW1、4rbB、Beed、hvQb Q1（確切性的實際影響） | 完成 |
+| `onecore/` | 實驗 1：工作站 1 個 P-core（`PCORES=0`，device `i7-14700-P1`），五個 data set，M=4096，base、prune、pool K=64/256/1024，3 次取中位數，設定同 E4b / Table 5 | 演算法 vs 平行加速；1 核是否為 sequential SOTA | 完成（12/08 14:00–16:33，0 failures） |
+| `nano5-cpu/` | 實驗 2：Nano5 H100 節點的 CPU（Xeon Platinum 8480+，2 socket × 56 核，每 socket 8 通道 DDR5），8 執行緒、記憶體綁同一 NUMA node；設定同 Table 5，另加 SIFT M=1024 K=256 的 1/2/4/8 執行緒擴展（同 Figure 5） | 硬體相依、單通道 | 完成（job 521519，hgpn06，0 failures） |
+| `overlap/` | 實驗 3：已存的非確切序列（RTX 5080 的 dot、SGEMM、TF32 設定；H100 的 dot、SGEMM、TF32）與同設定 exact 序列比較：第一個不同的 pick、之後逐位置相同的比例、子集重疊比例 | 確切性的實際影響 | 完成 |
 | `cml18-cpu/` | 實驗 2b：cml18（Xeon Gold 6242R，2 socket × 20 核，每 socket 6 通道 DDR4-2933）一個 socket，SIFT、GloVe，M=4096，base 與 pool K=1024，8/16/20 執行緒，3 次中位數（`scripts/n4_cml18_cpu.sh`） | 同實驗 2：伺服器 CPU 用更多核時 pool 是否仍快於 GPU base | 完成（12/08 16:50–17:01，0 failures） |
 
 注意事項：

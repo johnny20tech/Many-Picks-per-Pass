@@ -114,7 +114,7 @@ Rerun: `~/.venvs/maxdiv/bin/python scripts/e9_ties_cascade.py` (about 2 min) and
 `~/.venvs/maxdiv/bin/python scripts/e9_cascade.py` (about 30 min on the laptop, GIST 19 min of it); both need
 `code/gpu/fps_gpu` built and the data in `data/`.
 
-## Ablation of the two pool rules (rebuttal, hvQb W3, 12/10)
+## Ablation of the two pool rules (rebuttal, 12/10)
 
 Question: which of the two rules makes the batched picks exact? `fps_cpu --ablate` (pool only; default `none`
 is unchanged and gave the same sequences and times as before):

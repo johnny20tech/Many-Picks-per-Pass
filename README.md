@@ -89,7 +89,7 @@ OMP_NUM_THREADS=8 ./code/cpu/fps_cpu --data data/sift-128-euclidean.bin --M 4096
 ```
 
 Each program prints the median time and whether every pick sequence was identical to the reference, and appends
-one CSV row per repetition when given `--csv FILE`. `make -C code/gpu test DATA=data/sift-128-euclidean.bin` runs
+one CSV row per repetition when given `--csv FILE`. `make -C code/gpu test DATA=$PWD/data/sift-128-euclidean.bin` runs
 all four GPU methods once with verification.
 
 ### 4. Reproduce the paper's experiments

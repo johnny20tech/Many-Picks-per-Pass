@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # N2 C: high-D synthetic data (gen_clusters with wide clusters, so rounds are like real data), base vs pool on the RTX 5080
 set -uo pipefail
-cd ~/NTU-PP-MiniConf
+cd "$(dirname "$0")/.."
 O=results/N2/highd; mkdir -p $O data-n1
 g++ -O2 -std=c++17 code/tools/gen_clusters.cpp -o /tmp/pp/gen_clusters
 [ -s data-n1/hd1536.bin ] || /tmp/pp/gen_clusters data-n1/hd1536.bin 100 10000 1536 0.1 7

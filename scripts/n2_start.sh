@@ -2,7 +2,7 @@
 # N2 D: start-point sensitivity. GPU base and pool (K=256, BT=32) at M=4096 from three other start points per dataset;
 # pool is checked against base from the same start (--verify).
 set -uo pipefail
-cd ~/NTU-PP-MiniConf
+cd "$(dirname "$0")/.."
 BIN=/tmp/pp/fps_gpu_n2d; O=results/N2/start; mkdir -p $O
 for bin in data/*.bin; do
   name=$(basename $bin .bin)

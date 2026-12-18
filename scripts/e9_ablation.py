@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""E9 ablation of the pool's two rules (rebuttal, reviewer hvQb W3): which rule makes the batched picks exact?
+"""E9 ablation of the pool's two rules (rebuttal): which rule makes the batched picks exact?
 
 fps_cpu --ablate selects the pool variant:
   none  ours: (K+1)-th (distance, index) threshold, candidates ordered by (distance, index)
